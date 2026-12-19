@@ -1,0 +1,4139 @@
+
+<!DOCTYPE html>
+
+<!--[if lt IE 7 ]> <html lang="vi" id="top" class="no-js ie6"> <![endif]-->
+<!--[if IE 7 ]>    <html lang="vi" id="top" class="no-js ie7"> <![endif]-->
+<!--[if IE 8 ]>    <html lang="vi" id="top" class="no-js ie8"> <![endif]-->
+<!--[if IE 9 ]>    <html lang="vi" id="top" class="no-js ie9"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--> <html lang="vi" id="top" class="no-js"> <!--<![endif]-->
+
+<head>
+<APM_DO_NOT_TOUCH>
+
+<script type="text/javascript">
+(function(){
+window.wjIJ=!!window.wjIJ;try{(function(){(function(){})();var I_=39;try{var j_,L_,O_=I(641)?1:0,Z_=I(967)?0:1,_i=I(291)?1:0,ji=I(424)?1:0,Ji=I(808)?0:1,zi=I(75)?1:0,Zi=I(448)?1:0,sj=I(780)?0:1,zj=I(87)?1:0;for(var si=(I(124),0);si<L_;++si)O_+=(I(198),2),Z_+=I(543)?2:1,_i+=(I(94),2),ji+=I(782)?1:2,Ji+=(I(15),2),zi+=I(550)?2:1,Zi+=I(415)?2:1,sj+=(I(896),2),zj+=I(917)?1:3;j_=O_+Z_+_i+ji+Ji+zi+Zi+sj+zj;window.sz===j_&&(window.sz=++j_)}catch(_I){window.sz=j_}var iI=!0;function l(_,J){_+=J;return _.toString(36)}
+function jI(_){var J=93;!_||document[z(J,211,198,208,198,191,198,201,198,209,214,176,209,190,209,194)]&&document[O(J,211,198,208,198,191,198,201,198,209,214,176,209,190,209,194)]!==l(68616527573,J)||(iI=!1);return iI}function z(_){var J=arguments.length,L=[];for(var Z=1;Z<J;++Z)L.push(arguments[Z]-_);return String.fromCharCode.apply(String,L)}function O(_){var J=arguments.length,L=[],Z=1;while(Z<J)L[Z-1]=arguments[Z++]-_;return String.fromCharCode.apply(String,L)}function lI(){}
+jI(window[lI[O(I_,149,136,148,140)]]===lI);jI(typeof ie9rgb4!==O(I_,141,156,149,138,155,144,150,149));jI(RegExp("\x3c")[l(1372166,I_)](function(){return"\x3c"})&!RegExp(z(I_,159,90,139))[z(I_,155,140,154,155)](function(){return"'x3'+'d';"}));
+var LI=window[z(I_,136,155,155,136,138,143,108,157,140,149,155)]||RegExp(z(I_,148,150,137,144,163,136,149,139,153,150,144,139),l(-21,I_))[l(1372166,I_)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),zI=+new Date+(I(316)?6E5:350786),ZI,SI,ij,Ij=window[z(I_,154,140,155,123,144,148,140,150,156,155)],Jj=LI?I(464)?3E4:43419:I(831)?6804:6E3;
+document[O(I_,136,139,139,108,157,140,149,155,115,144,154,155,140,149,140,153)]&&document[z(I_,136,139,139,108,157,140,149,155,115,144,154,155,140,149,140,153)](z(I_,157,144,154,144,137,144,147,144,155,160,138,143,136,149,142,140),function(_){var J=84;document[O(J,202,189,199,189,182,189,192,189,200,205,167,200,181,200,185)]&&(document[z(J,202,189,199,189,182,189,192,189,200,205,167,200,181,200,185)]===l(1058781899,J)&&_[O(J,189,199,168,198,201,199,200,185,184)]?ij=!0:document[O(J,202,189,199,189,
+182,189,192,189,200,205,167,200,181,200,185)]===l(68616527582,J)&&(ZI=+new Date,ij=!1,lj()))});function lj(){if(!document[O(4,117,121,105,118,125,87,105,112,105,103,120,115,118)])return!0;var _=+new Date;if(_>zI&&(I(187)?6E5:652657)>_-ZI)return jI(!1);var J=jI(SI&&!ij&&ZI+Jj<_);ZI=_;SI||(SI=!0,Ij(function(){SI=!1},I(698)?1:0));return J}lj();var Lj=[I(445)?17795081:24437129,I(208)?27611931586:2147483647,I(338)?1558153217:818910364];
+function Oj(_){var J=15;_=typeof _===z(J,130,131,129,120,125,118)?_:_[O(J,131,126,98,131,129,120,125,118)](I(957)?31:36);var L=window[_];if(!L||!L[O(J,131,126,98,131,129,120,125,118)])return;var Z=""+L;window[_]=function(_,J){SI=!1;return L(_,J)};window[_][z(J,131,126,98,131,129,120,125,118)]=function(){return Z}}for(var zj=(I(686),0);zj<Lj[z(I_,147,140,149,142,155,143)];++zj)Oj(Lj[zj]);jI(!1!==window[z(I_,158,145,112,113)]);window.SO=window.SO||{};window.SO.iLJ="085473552d16e80081930d63c28c6b2c8ab679c37c9ba93ccb245ac7be0c4a210cae2c5319cb639a4faea720f43e6d786947b9c87d4002d34683cd1df4c1d6b98758aea9556f34a7962dda69740eb8db7bdf8f847cb898cf18acb9d631b2cbb313c1a8e852b218c9b84cdac07934830019552afb69e759ce33827adbc1b669363e72ff294a520ec1b921527dd929239cad67f8c7653f5ef28905c60389126ac719a3704a94f33e9ab9b1b3d30b268b2f2cff6c0f10157b31529c2a9bfb48efd7c7f079436797bcef5270b906a522ddffeb33ec8e956d586b99e1705a5434d197c616f35f39d1d8cb126d480420eab5c5";
+function Zj(_){var J=+new Date,L;!document[z(72,185,189,173,186,193,155,173,180,173,171,188,183,186,137,180,180)]||J>zI&&(I(250)?6E5:387062)>J-ZI?L=jI(!1):(L=jI(SI&&!ij&&ZI+Jj<J),ZI=J,SI||(SI=!0,Ij(function(){SI=!1},I(408)?1:0)));return!(arguments[_]^L)}function I(_){return 754>_}
+(function(){var _=/(\A([0-9a-f]{1,4}:){1,6}(:[0-9a-f]{1,4}){1,1}\Z)|(\A(([0-9a-f]{1,4}:){1,7}|:):\Z)|(\A:(:[0-9a-f]{1,4}){1,7}\Z)/ig,J=document.getElementsByTagName("head")[0],L=[];J&&(J=J.innerHTML.slice(0,1E3));while(J=_.exec(""))L.push(J)})();})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
+
+})();
+
+</script>
+</APM_DO_NOT_TOUCH>
+
+<script type="text/javascript" src="/TSPD/08a7308be2ab2000d1bf3e9e3d35ba62ca92cfe974332cc99ad509b9281aa1b3451b48bc25100d4c?type=17"></script>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Mua vé</title>
+<meta name="keywords" content="cgv, cgv cinemas vietnam, rap chieu phim, lich chieu, phim moi nhat, trailer phim, phim sap chieu" />
+<meta name="title" content="Mua vé" />
+<meta name="description" content="Trải nghiệm điện ảnh chất lượng nhất tại cụm rạp CGV trên toàn quốc. Trang thông tin tổng hợp lịch chiếu, trailers phim mới nhất tại CGV Cinemas Việt Nam." />
+<meta name="author" content="CGV Cinemas Vietnam"/>
+<meta name="publisher" content="CGV Cinemas Vietnam"  />
+<meta property="fb:app_id" content="1711898955707825" />
+<meta property="fb:pages" content="395143205624" />
+<meta property="og:site_name" content="Cgv.vn"  />
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Mua vé" /><meta property="og:description" content="Trải nghiệm điện ảnh chất lượng nhất tại cụm rạp CGV trên toàn quốc. Trang thông tin tổng hợp lịch chiếu, trailers phim mới nhất tại CGV Cinemas Việt Nam." /><meta property="og:image" itemprop="thumbnailUrl" content="https://www.cgv.vn/media/wysiwyg/2024/rsz_thumb_cgv.jpg"><meta property="og:image:secure" content="https://www.cgv.vn/media/wysiwyg/2024/rsz_thumb_cgv.jpg"/><meta property="og:image:width" content="500"/><meta property="og:image:height" content="283"/><link rel="canonical" href="https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15435005/dy/20261218" />
+<meta name="robots" content="INDEX,FOLLOW" />
+<meta name="google-site-verification" content="UEWWiNkGp-8XEvn-Ya15ciNeBKn3WECih18dJ5ZRUlY" />
+<link rel="shortcut icon" href="https://www.cgv.vn/media/favicon/default/cgvcinemas-vietnam-favicon.ico" type="image/x-icon" />
+<!--[if lt IE 7]>
+<script type="text/javascript">
+//<![CDATA[
+    var BLANK_URL = 'https://www.cgv.vn/js/blank.html';
+    var BLANK_IMG = 'https://www.cgv.vn/js/spacer.gif';
+//]]>
+</script>
+<![endif]-->
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/base/default/aw_blog/css/style.css" media="all" />
+<script type="text/javascript" src="https://www.cgv.vn/js/prototype/prototype.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/lib/jquery/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/lib/jquery/noconflict.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/lib/ccard.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/prototype/validation.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/scriptaculous/builder.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/scriptaculous/effects.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/scriptaculous/dragdrop.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/scriptaculous/controls.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/scriptaculous/slider.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/varien/js.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/varien/form.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/mage/translate.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/mage/cookies.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/google/ga.js"></script>
+<script type="text/javascript" src="https://www.cgv.vn/js/varien/weee.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/modernizr.custom.min.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/selectivizr.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/matchMedia.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/matchMedia.addListener.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/enquire.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/cgv.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/app.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/jquery.cycle2.min.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/jquery.cycle2.swipe.min.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/jquery.cycle2.carousel.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/slideshow.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/lib/imagesloaded.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/enterprise/js/scripts.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/minicart.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/jquery.colorbox.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/js/swiper-bundle.min.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/enterprise/js/enterprise/catalogevent.js"></script>
+<script type="text/javascript" src="https://static-cgv.vncdn.vn/skin/frontend/cgv/enterprise/js/enterprise/wishlist.js"></script>
+<link rel="stylesheet" href="//fonts.googleapis.com/css?family=Raleway:300,400,500,700,600" />
+<link href="https://www.cgv.vn/default/newsoffer/rss/index/store_id/1/" title="Tin Khuyến Mãi Và Ưu Đãi Hấp Dẫn Tại CGV Cinemas Việt Nam" rel="alternate" type="application/rss+xml" />
+<!--[if  (lte IE 8) & (!IEMobile)]>
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/styles-ie8.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/enterprise/css/enterprise-ie8.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/madisonisland-ie8.css" media="all" />
+<![endif]-->
+<!--[if (gte IE 9) | (IEMobile)]><!-->
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/enterprise/css/enterprise.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/swiper-bundle.min.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/styles.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/colorbox.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/madisonisland.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/g-erp-cgv.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/css/custom-cgv.css" media="all" />
+<!--<![endif]-->
+
+<script type="text/javascript">
+//<![CDATA[
+Mage.Cookies.path     = '/';
+Mage.Cookies.domain   = '.cgv.vn';
+//]]>
+</script>
+<meta name="viewport" content="initial-scale=1.0, width=device-width" />
+
+<script type="text/javascript">
+//<![CDATA[
+optionalZipCountries = ["HK","IE","MO","PA"];
+//]]>
+</script>
+<script type="text/javascript">//<![CDATA[
+        var Translator = new Translate({"HTML tags are not allowed":"kh\u00f4ng ch\u1ea5p nh\u1eadn th\u1ebb HTML","Please select an option.":"Ph\u1ea3i ch\u1ecdn m\u1ed9t gi\u00e1 tr\u1ecb.","This is a required field.":"Ph\u1ea3i nh\u1eadp th\u00f4ng tin.","Please enter a valid email address. For example johndoe@domain.com.":"Vui l\u00f2ng nh\u1eadp \u0111\u00fang \u0111\u1ecba ch\u1ec9 email. V\u00ed d\u1ee5: johndoe@domain.com","Please enter 6 or more characters without leading or trailing spaces.":"Vui l\u00f2ng nh\u1eadp 6 k\u00fd t\u1ef1 tr\u1edf l\u00ean, kh\u00f4ng kho\u1ea3ng tr\u1eafng ho\u1eb7c d\u1ea5u c\u00e1ch d\u1eabn","Please make sure your passwords match.":"Vui l\u00f2ng \u0111\u1ea3m b\u1ea3o m\u1eadt kh\u1ea9u ph\u00f9 h\u1ee3p.","Please select one of the above options.":"Ph\u1ea3i ch\u1ecdn m\u1ed9t gi\u00e1 tr\u1ecb.","Please select one of the options.":"Ph\u1ea3i ch\u1ecdn m\u1ed9t gi\u00e1 tr\u1ecb.","This date is a required value.":"Ph\u1ea3i nh\u1eadp th\u00f4ng tin.","Please enter a valid full date":"Vui l\u00f2ng nh\u1eadp \u0111\u00fang \u0111\u1ecbnh d\u1ea1ng ng\u00e0y sinh","Complete":"Ho\u00e0n T\u1ea5t","Please specify shipping method.":"B\u1ea1n ph\u1ea3i ch\u1ecdn ph\u01b0\u01a1ng th\u1ee9c thanh to\u00e1n.","Please specify payment method.":"B\u1ea1n ph\u1ea3i ch\u1ecdn ph\u01b0\u01a1ng th\u1ee9c thanh to\u00e1n.","Add to Cart":"\u0110\u1eb7t mua","In Stock":"C\u00f2n h\u00e0ng","Out of Stock":"H\u1ebft h\u00e0ng","Save":"L\u01b0u l\u1ea1i","Cancel":"H\u1ee7y","Add to Wishlist":"L\u01b0u l\u1ea1i"});
+        //]]></script><script>
+function getMobileOperatingSystem() {
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+    // Windows Phone must come first because its UA also contains "Android"
+    if (/windows phone/i.test(userAgent)){return "Windows Phone";}
+    if (/android/i.test(userAgent)) {return "Android";}
+    if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {return "iOS";}
+    return "unknown";
+}
+var field = 'deeplink';
+var dl_url = window.location.href;
+var dl_now = new Date().valueOf();
+if(dl_url.indexOf('?' + field + '=') != -1){
+	var lastUrl='',append_src='';
+	const queryString = window.location.search;
+	const urlParams = new URLSearchParams(queryString);
+	const cgvdl = urlParams.get('deeplink');
+	if (dl_url.includes('?') && dl_url.includes('&')){
+		append_src = queryString.slice(queryString.indexOf('&'));
+	}
+	const getPathFromUrl = dl_url.split("?")[0];
+	lastUrl +=  getPathFromUrl+ '?source=web' + append_src;
+	if(getMobileOperatingSystem()==='Android'){
+	    setTimeout(function () {if (new Date().valueOf() - dl_now > 100) return; window.location = lastUrl; }, 10);
+		window.location = atob(decodeURIComponent(cgvdl))+append_src;
+	}else if(getMobileOperatingSystem()==='iOS'){
+		setTimeout(function () { window.location = lastUrl; }, 10);
+		window.location = atob(decodeURIComponent(cgvdl))+append_src;
+	}
+}
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-55803327-1', 'auto');
+  ga('send', 'pageview');
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MSDTZ2C');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Viet tracking -->
+<script src='//cdnt.netcoresmartech.com/smartechclient.js'></script> 
+<script>smartech('create', 'ADGMOT35CHFLVDHBJNIG50K96A9NS1B3N9HRR3983R33HRONTL6G');smartech('register', 'd072e0b5f30e44990b34dec62fde4fe1');smartech('identify', 'ktea28072006@gmail.com');smartech('dispatch','Page Browse',{'url':"https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15435005/dy/20261218"});</script> 
+
+<!-- The core Firebase JS SDK is always required and must be listed first -->
+<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-messaging.js"></script></head>
+<body class=" cinemas-booking-tickets">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MSDTZ2C"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="mtw_banner_left">
+<div class="content-banner"><a href="https://www.cgv.vn/default/newsoffer/cgv-vnpay-promo/"><img src="https://static-cgv.vncdn.vn/media/wysiwyg/2026/122026/Banner_CGV_120x600.jpg" /></a></div>
+</div>
+<div class="mtw_banner_right"><a href="https://www.cgv.vn/default/newsoffer/cgv-vnpay-promo/"><img height="600" src="https://static-cgv.vncdn.vn/media/wysiwyg/2026/122026/Banner_CGV_120x600.jpg" width="120" /></a></div>
+<script type="text/javascript">// <![CDATA[
+$j(window).ready(function () {
+var wsize = ($j(window).width() );
+      if(wsize>=771){
+            var adjlsize = (wsize/2) - 635;
+            var adjrsize = (wsize/2) - 635;
+             
+      }
+});
+// ]]></script>        <!-- BEGIN GOOGLE ANALYTICS CODE -->
+    <script type="text/javascript">
+        //<![CDATA[
+        var _gaq = _gaq || [];
+        
+_gaq.push(['_setAccount', '55803327']);
+
+_gaq.push(['_trackPageview']);
+        
+        (function() {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();
+        //]]>
+    </script>
+    <!-- END GOOGLE ANALYTICS CODE -->
+    
+<div class="wrapper">
+        <noscript>
+        <div class="global-site-notice noscript">
+            <div class="notice-inner">
+                <p>
+                    <strong>JavaScript seems to be disabled in your browser.</strong><br />
+                    You must have JavaScript enabled in your browser to utilize the functionality of this website.                </p>
+            </div>
+        </div>
+    </noscript>
+    <div class="page">
+        <div class="mtw_banner_top">
+	    
+	<div class="mtw_banner_top_content">
+		
+<!-- 4. Hiển thị ra HTML -->
+<a href="https://www.cgv.vn/default/newsoffer/cgv-zalo/" target="_blank" rel="noopener noreferrer">
+    <img src="https://static-cgv.vncdn.vn/media/wysiwyg/2026/122026/zalopay_tangve_banmoi.jpg" 
+         alt="ZaloPay" 
+         style="max-width: 980px; height: 80px; display: block;" />
+</a>
+</div>
+	
+	<script type='text/javascript'>
+		<!--//<![CDATA[
+			$j(document).ready(function(){
+				$j(".mtw_banner_top_content").mouseup(function(){
+					var src_data = $j(this).find('embed').attr('flashvars');				
+					if(src_data){
+						var url = src_data.split('=');
+						window.open(decodeURIComponent(url[2]), '_blank');
+					}
+				});
+			});
+		//]]>-->
+	</script>
+</div>
+<!--[if IE 8]>
+    <style>
+        .mtw_banner_left,.mtw_banner_right {
+            display:none;
+        }
+    </style>
+<![endif]-->
+<div class="header-language-background">
+	<div class="header-container">
+		<div class="header-language-right">
+			<!--div class="header-career mn-career">
+				<p>
+					<a href="https://www.cgv.vn/default/careers">
+						Tuyển dụng					</a>
+				</p>
+			</div-->
+			<div class="header-career mn-newsoffer">
+				<p>
+					<a href="https://www.cgv.vn/default/newsoffer">
+						Tin mới & Ưu đãi					</a>
+				</p>
+			</div>
+			
+			<div class="header-career mn-myticket">
+				<p>
+					<a href="https://www.cgv.vn/default/sales/order/history/">
+						Vé Của Tôi					</a>
+				</p>
+			</div>
+			<div class="header-language-container">
+				<div class="store-language-container">
+					<div class="form-language">
+    <ul id="select-language" title="Ngôn ngữ" onchange="window.location.href=this.value">
+            		        <li value="https://www.cgv.vn/en/cinemas/booking/tickets/site/046/seq/15435005/dy/20261218?___from_store=default"><a href="https://www.cgv.vn/en/cinemas/booking/tickets/site/046/seq/15435005/dy/20261218?___from_store=default"><span>EN</span></a></li>
+            		        <li value="https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15435005/dy/20261218?___from_store=default"class="current" selected="selected"><span>VN</span></li>
+        </ul>
+</div>
+
+
+
+
+
+
+
+
+
+				</div>
+			</div>				
+			<div class="header-top-account">			
+				<div class="account-header-wrapper mn-login">
+						<p class="logout-msg"><a href="https://www.cgv.vn/default/customer/account/" title="Tài khoản">Xin chào, NGUYỄN DUY KHÁNH!</a> <a href="https://www.cgv.vn/default/customer/account/logout/" title="Thoát">Thoát</a></p>
+							</div>
+			</div>			
+		</div>
+	</div>
+</div>
+<header id="header" class="page-header">
+    <div class="page-header-container">
+        <a class="logo" href="https://www.cgv.vn/default/">
+            <img src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/cgvlogo.png" alt="CGV Cinemas" class="large" />
+            <img src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/cgvlogo-small.png" alt="CGV Cinemas" class="small" />
+        </a>
+        <!-- Skip Links -->
+        <div class="skip-links">
+            <a href="#header-nav" class="skip-link skip-nav">
+                <span class="icon"></span>
+                <span class="label">Menu</span>
+            </a>
+			
+            <a href="https://www.cgv.vn/default/sales/order/history/" class="skip-myticket">
+                <span class="icon"></span>
+            </a>
+            <!--<a href="#header-search" class="skip-link skip-search">
+                <span class="icon"></span>
+                <span class="label">Tìm kiếm</span>
+            </a>-->
+            <div class="account-cart-wrapper">
+                <a href="https://www.cgv.vn/default/customer/account/" data-target-element="#header-account" class="skip-link skip-account">
+                    <span class="icon"></span>
+                    <span class="label">Đăng nhập/ Đăng ký</span>
+                </a>       
+            </div>
+        </div>
+        <!-- Navigation -->
+        <div id="header-nav" class="skip-content">
+            	    <nav id="nav">
+        <ol class="nav-primary">
+			<li  class="level0 nav-1 first last parent"><a href="https://www.cgv.vn/default/movies.html" class="level0 has-children">Phim</a><ul class="level0"><li  class="level1 nav-1-1 first"><a href="https://www.cgv.vn/default/movies/now-showing.html" class="level1 ">Phim Đang Chiếu</a></li><li  class="level1 nav-1-2 last"><a href="https://www.cgv.vn/default/movies/coming-soon-1.html" class="level1 ">Phim Sắp Chiếu</a></li></ul></li>			
+						<!--li class="level0 nav-2 first last">
+				<a class="level0" href="https://www.cgv.vn/default/cinox/reserve/">Lịch Chiếu</a>
+			</li-->
+			
+						<li class="level0 nav-2 parent first last">
+				<a class="level0 has-children" href="javascript: void(0);">Rạp CGV</a>
+				<ul class="level0">
+					<li class="level1 nav-3-1 last">
+						<a class="level1" href="https://www.cgv.vn/default/cinox/site/">Tất Cả Các Rạp</a>
+					</li>
+					<li class="level1 nav-3-2 last">
+						<a class="level1" href="https://www.cgv.vn/default/theaters-special">Rạp Đặc Biệt</a>
+					</li>	
+					<li class="level1 nav-3-3 last">
+						<a class="level1" href="https://www.cgv.vn/default/theaters/special/3d">Rạp 3D</a>
+					</li>	
+				</ul>
+			</li>
+			
+						<li class="level0 nav-4 parent first last">
+				<a class="level0 has-children" href="javascript: void(0);">Thành viên</a>
+				<ul class="level0">
+					<li class="level1 nav-4-2 first">
+						<!--<a class="level0" href="https://www.cgv.vn/default/sales/order/history/">Thành viên</a>-->
+						<a class="level1" href="https://www.cgv.vn/default/customer/account/login">Tài khoản CGV</a>
+					</li>
+					<li class="level1 nav-4-3 last">
+						<a class="level1" href="https://www.cgv.vn/default/cgv-membership">Quyền lợi</a>
+					</li>
+				</ul>
+			</li>
+			
+			<li class="level0 nav-5 parent first last">
+				<a class="level0 has-children" href="javascript: void(0);">Quầy Dịch Vụ Online</a>
+													<ul class="level0">
+																<!--						<li class="level1 nav-5-1 ">
+							<a class="level1" href=""></a>
+						</li>
+						-->
+											<li class="level1 nav-5-1">
+							<a class="level1" href="https://www.cgv.vn/default/online-store/movie-voucher.html">Quầy Online</a>
+						</li>
+						<li class="level1 nav-5-1">
+							<a class="level1" href="https://www.cgv.vn/default/cinemas/sale">Thuê Rạp & Vé Nhóm</a>
+						</li>			
+						<li class="level1 nav-5-1">
+							<a class="level1" href="https://www.cgv.vn/default/gift">CGV eGift</a>
+						</li>
+						<li class="level1 nav-5-1">
+							<a class="level1" href="https://www.cgv.vn/default/cgv-rules">CGV Rules</a>
+						</li>
+					</ul>
+							</li>
+        </ol>
+    </nav>
+	
+<style type="text/css">
+.nav-primary ul.level0 li a:hover{background:none}
+.level1{text-transform: capitalize;}
+</style>
+<script type="text/javascript">
+	$j(document).ready(function(){
+		$j('li.level0.nav-1 a.has-children').attr('href','#');
+		$j('.categorypath-movie-voucher.category-movie-voucher li.category11 a,.categorypath-gift-card.category-gift-card li.category11 a').attr('href','#');
+	});
+</script>
+        </div>
+        <!-- Search -->
+        <div id="header-search" class="skip-content">
+            
+<div class="header-search-left">
+	
+	
+</div>
+
+<div class="header-search-right">
+	<p><a href="https://www.cgv.vn/default/movies/now-showing.html"><img alt="" src="https://static-cgv.vncdn.vn/media/wysiwyg/news-offers/mua-ve_ngay.png" /></a></p></div>
+
+
+
+
+        </div>
+        <!-- Account -->
+		<div id="header-account" class="skip-content">
+            <div class="links">
+        <ul>
+                                    <li class="first" ><a href="https://www.cgv.vn/default/customer/account/" title="Tài khoản" >Tài khoản</a></li>
+                                                                                                <li ><a href="https://www.cgv.vn/default/checkout/cart/" title="Giỏ hàng" class="top-link-cart">Giỏ hàng</a></li>
+                                                <li ><a href="https://www.cgv.vn/default/checkout/" title="Thanh toán" class="top-link-checkout">Thanh toán</a></li>
+                                                <li class=" last" ><a href="https://www.cgv.vn/default/customer/account/logout/" title="Thoát" >Thoát</a></li>
+                        </ul>
+</div>
+        </div>
+    </div>
+</header>
+ 
+<script type="text/javascript">
+    $j(document).ready(function(){
+		if (sessionStorage.getItem('popupFragment') === 'true') {
+            $j('.fragment').hide();
+        } else {
+            $j('.fragment').show();
+        }
+        $j('.fragment #fragmentClose').on('click', function(e) {
+            $j('.fragment').remove();
+            sessionStorage.setItem('popupFragment','true');
+        });
+	});
+        
+</script>
+<style>
+        #fragmentClose {
+            position:fixed;
+            bottom:90px; right:5px;
+            display:block; background:url(/skin/frontend/cgv/default/images/icon_close.png) no-repeat top center;
+            width:32px;
+            height:32px;
+            text-indent:-9999px;
+            z-index: 9999;
+            border: none;
+        }
+		/* .mtw_banner_left img, .mtw_banner_right img, .slideshow-container img, .product-collateral img, .sect-person a, .home-promotion-card img{
+			cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxMAAAsTAQCanBgAABIOSURBVGhD7ZppeFzVecf/555779zZNTOa0UgjjXbbSLYky/sCNvESbDBmNYuxQ1ICIYQSN2nSJ6FxaEjSPk1JCU3TEpJAeBICTkiBNMTYLPKGAMnyIo9lW9Zm7ctsGs1yl3P6QcYVEyAxGDum/X3QB533f875P+897z3nngH+n/8jfPE3RzdWv9hwB8BJdtvHCQEAsGyZeKS459ObC0/9/eLPfWVadtDHiUnDZjPl9KQ005kpKrmm6ltVq7e4swM/LlAAgCxTtqpi5UyXZ1bKaSkfmygjvd1NexEOG9mCix0KAFVeL+3y54p9FeVX9ipOpasouPRvLNeXfHvRipHgXJ5oaAxlAPBs8cXIpOGqKmJ+qR+HF830DHgCVRNmXWgqs9VIEyUb19Cld9+5dPUlee5E24oNx8MNDRe3cQoA3d3drNZd4Bg8Nd6nleUGICFXsxBTU5CJz/moqb/fnb+uOzgrOqE27DzcFs/u5GJicg0DcJX5xy0nh22RrvYmbgx0INHbj86WnemXf//dky+8+CNX/ooV8rAaea3z1dA7u7i4OGN4YGCALfAVCxNDGVN8onsIw8e7sfvgXvOu1nYxPhCLF1RF8y2llwZLEvtDJ04k3tnNxcPka+k0lrqiwVLRAvMATaEvMuxIxgCkACRwrH/ngeOl/mmWuLccwEW7OTmTYQAIhUJ8emFFVEor/mFtQneak9QkUVGNGSkaHcy018+3F/tqVy7Os7zacqxFnaq9WHiHYQDoGOrQaorLx0XNWtDPMppkV2VmlgjiqXR6qOt48rIrN844QSeu3Dg/1NDQcNFV7D8yDAAdAx2ZuuDsCUlXAqe4mmZS2gQGXekeTI6uqIxGSmr/irzYvedoT0MkW/uXzrsaBoDO/rZUTfGstJKU/RGuqapDN1ETdHlXY8fYTeXT0zbzrDlScVNHR3MmW/uXzHsaBoDOvuMT9XXzEoGouWhYM9SUjcuCnmbOie79C9d7b1a5M9fnnXugN9SoZ2v/UnlfwwBw8mQoNa9mTjRfN5ePxHXV4oiZnN3RjCUyuHvt8sI7jkZlw14YODYSCl0U++4/aRgAQh2hTGn1wuE8ai2MGETyCAkpHUqmvbLcvHhF/t3RlFeelTe3LXQeM30jQGe63QvsknRfjqzc7zNZ7g1YrNeVWx0VS3MD+vWzZ/Y3dHezbN2fZRgAOjoOafMW1fRLzsKcUc5cTi0p9bX0J0b1cINtbfDWtri//NL8+sOh0N6PfE3fOWeOFDP419p049ERUVkmOl3FktOVP5JRKxJEWN6bTmyMT6SWL6usfePgQNcY8MAZ7Z9tGKff0z2hA8PBV/fycbO1VBJGOGsPa4dbO3Z0rq6exYSi5ZdVVB4ItTSmsrXnkumy+ZMnM5l/j1BJYQD8Xh9KiopQVFCAZDqNpKqJYU0rTaaSV12xpLmhpf3Q4Nvad+y0/iwI4QefeKLLGyjbrQeXSH2ePAcZH3M4/umhX54IDvZ1FNbcv+me73iyZR+GW/KLZ9TluJ+p9ea/tnnBJ2rCmnZLVJBkSkUoJgXlJaXoHxrConnzceu118HldKIkWIIRNVMyPDb4+MMP/970dl9nleGp9DQ1pZdWV/d4cqc7eMrunjBUUWt6rW2wOHekLuapXb/krsW+qpqCqvWXdoUaGs6qoD3zDOjnb3CUf26TU4o1VVoGUrEXhiXTJyhjJa6JyEDM0OfFiBi02+y4a/NmLJw7F7k5brS0Hkbv4CB8Hg+oIGAsFoM4Hs4r9ZbsePmtHd34MIZx+hFvO9Q8vG7xqkiBL5hbnhOYsS6myAunb7r/6YDC8w8MJCzB48n9rx4Yzta+HxtWYI5DYjsVWVwvmrXRtzqET2e4JEqGihGd+2SmOy15AXd5SQkEQUBRIABREFBXW4NYLI7X9u3FyNgYGOcop4AbxvaGzqNHcK4PAffc83ee22zrX/y1aO5yb298fmZ56MbG+tbvXep6vXPtnane7Ph3Y+tWCPUB+qSc5LeOpAgqymRAMOP7P7PhjSYNlkwKGdEExe4EpRTjiQRKi4K4avUnoWsaHn/6V0ilJ0tIHtexxGpGR+mC3+VVOq579NFHtQ+V4WyKvA5f71FVK+rs6Quu/FX9of2Z7XPc1X87qJiV+kW3vf6n9t6cg7Be+ctWEfdGwowykwCXjUCAjgV1GaxaxpCTL+PAMQGqaoAZDEQgmEglYZJlvLBzBzQ1A4UzlBgqZhNg3OZEiojWnDj+463ukHr2Ret9sHoEHhae6xMve0nqyjWeqfkMuVPK76srdZXfl18pfOHZhn3zOefvOeZjD4nzJBjfEkUi+QpFBP0UVJZBZQmEqcgxT+DqZQncvVlAeRkHlTg4AAKC/YcPw54cR+lEDBXxKJBMoZtQEHA4k2Pj3kQHwweq0u+D5BcipoBZbO3qORpSJfXk8e1HiDcimlwW/xyv/2HnWGfjH/bsuSZbh9PZtUpsjZ7ipraTHAa9BDHjKuiCD4pJgaLIAAg0zcBl9RF8d0sYX7snBauFQ9U1qJFR2JNxhHUVQxJF2KyAuPJgpNPIiw//4pvNzSl82KKVTcu+Y+qs9Vfo+nCyYL6MmekC16h/erluEnP93e1xhScixO511W/8wpeee/LRR2NTtQtKxS1eO70fApF3HCzDy+0bsXrpZmh6AczCPkjUgKYZYIyDcw5wBn+ujvn1BGYLQd8Y0JMSkZZNSIgm6ALFZTZLGiPD33WODH/7coDhXBsGgIN7mkdnbLxyfIR73JmkV45kfNGm8OiTA+3REi4YBfJ4wq2YHfOuufe+559+7LEUADz+I3PAJRm/UiTB0R4pxM8PLMOCunpUFbggECcyqUZY5DgYKARKIQiTDyZjDHazhprKDObXSdjdLCKtCXCA4VLK4fTldR9xlN/5k8H2M5+kzmmVzqZq642yF8Os4YEGHQC9/vZrrip3Ob5UledbVDhjXhP3uG9KHF1TnOeS/wVMn8c0jnBGgtt7BVRyLxRJggjg2Ik9sNt+B7dtGCIZh9XCIYBBy6SgqhoADkmkiKVlnGw1YdeTKVgMO6xFJZnxnODGH7/01G/entM5z/BURhpCRnfDmQ08P3qg7VjF9LqnTkQHW80To1fZtYG7TGrzBoL0dIAjFjfw5lEN5dYB6HoRCPFhNBzHgz/fhXF6FeZVfwrAWvR0ORCPNMNhNwAw6CqDphuAlsbsCoa3us3oGBIQUEyCLR1p3D3Q3/j2nD5Sw+/GwYMH9cMtbaHl80aaSt27PmfoCZdqcBjgGJoAmroBLZxGUU4L+nqieOqNJI4aAlbNrUFlngsmkxUezzR0tB+ATDohSUAibgCEI4czFLhkhDNW7H0zCW9s4k0PjK+/Eo1OvD3+eTcMAH/4samiyBPeajZlakAAKgEGB3QD4ALQEQYUIw3JOApHrh23XH4d6oryIHAOAgYwDSz1HGzOMRBCYDYLcJoIgm4JoiRiZpUVRjd7YPzQyGe/HY1Gp4593g3/7PsLSjz24d9ZzfxSZoB0dXGkGOByAAoFXAqBTwGsdsBlJugfbYdCd4CCQKJeQBcQHWqGYnoWlBoA5xAFoDDHChJnUOMaZJuAmmWeJ9b/dKw5e/yPtGhl8/tfPjbbbDL9cHRw+/xCz9NU4EA4xmBRAEo4mMGQ0Qg0nYDrBDlugmNdOqJRwJdDwI0ABHEOvLlvweYYATMYoHEEzARenwvxk2FY/GZINhOYybt3VE2vLL28Oz11Dud04/FezK++vPaO+vLfGOPxfRORsUUn35ygbW0SRJnC46IwyQSEAAIlsFgEKAqBzUmQSQNl+QTBfIJ0ChhI9KM0uBO+3DBESiCCwy9zOCwAZwyK3wLJZgLAQTJjmRKv9Y++eHzkGfbX3eBVROv+OXpLoV9OQSCApqpQcpNYd0scTgeBYTAwY3JDIVABIADnBIZmgFICQwcMg6FzkMFEgel+QKcCciwUDgkghgGLxQpKRTDD4NC1E6qubXCv0w5mz+cs1/CNNHdB6SPa8lsH2eGGgexWAMCyrQpWfXq6o2Ll6sIZSzaZksm7I+G+aQnZLxeyPlAwcA6MhQki4wxl03SIlACEgBABRCAQBAGEEFBx8v+CSCBSAocF0DMMkgGYRcBtAjJxA4pCIWQ4CNXBOA5Q1bjScbV6PHtqONsMU6t7pV0gO1BU02R0Hd5a84l1fMvtm+JCYjzw/b1dN3f0j10mJGNOkogIVI336+l0Ryo13pFIRUO5wTnXVvCeRWV6B5KaAcVsxqz5MzFt9l74PQmATx4EQMjpq3cOPvVsxSefAMoM2JgBJwNIBqAKgdlrQTqiwWRjpzJcWe29OtE2RfkOzsowAJciyb/OEeW5usWhb1pztbiisryNa/rJ51rb+w6FumbF0qn/jmuZHapq6htzDatob9cAsJLZtxZDNjfPzbzhEWMxLJlZjYI1qxCO7kBF0S7YLZMDTHo9bf5//wCMg3AGl8SQGeJoa2aoqwT80yUILqdupDMvqPHxL7o3oOd0F2TbNq81JzOxrMBhPTZz/Ug7PoBhAHDYLfbLCDN+mivKSonFVfnKcOfQVkAI4UayDdve83NOYNFd9+UlRx7KHzomTIv3YMU3vwy5qBBt+3+AOfXHoJgEcI7JwwEmZ52I6OACYLMCdjA4TQIaduvw5QDV0wTYvQ6Aml7PjKhr3BsiZw4ku16pXaLHRr6XEx/w5udY1uevnziCs1/DAICMqqnHbeCvXsLkP7wSH2wBgAaAhxB63wO+HKwNuSJjaxYPt+UfcQVBu1rRGmrG8YNDcAfT8HqAoT4NilWAQAjScR2n+g3IZoJiC4dHARJRDj3NUZoHOHwmTsB26Rq73XVNbGpNIasXxrYXsbjNTqQ1xTeljp1pmBJ0XiiaffPcXC2zI6gM5OSqfeCcw+CAy69i7S1xKAqgyJMT03UOQ+Oo9FBYCIMRz2CsBzgRAxJqAIGyefsMZ+WNS2/9534AeOqpx8tdPv/a3sNPGLbwM59fXCHcHNystU4d/7y8h6dyyjFwIObM+2mvEIAgUJgkCrtZRnLUhL07vODgEAgggEPhOqZ7KOwWMygVIBmAjQAz88DsFvGRtsH86eNq8L+eb9hXD85JarD9CdLd+vA0d/0Pq+Y/+INss7gQhtHQoBti6usROa9liPpBBQEmk4yaJcuw/LoHEU0thGgweImBYgWwSgII4xAECiZSiG5ywp4vfCZW3b1l96nBT53oaCuUTh3a88RPfrBdjceWxGJx4jRb4c2//F2vfT7IGv7QxLoP6o6i+mMx6r7Jqw1KRcEAFl57MxSJwpaxw5V8C7kuDaJEAYGCUApQExMU6beECNc7blD3bdsG3tLSdsJZEdyRiIdX5VI2X+OEmAQhWep1P5tOS//wyC9+8UcF9IIYBoDYwrJTzoSteFyn9e74CVxSlI+yAg+8Li/6TsXhsp2AaJJACAFnjDNN+8+UId7rWh8PT+2nteXoUMG04PPcwEiRSTrut1m+bvNKj0xbu+ld77jOe9GaSuHCuwJ5RHttrXawYqmfoPaOz0LOyUE6Poxw37+iOHiKESo+m47o38i9RT2arf8gXLAMA0C8tzlR6w0ecdgDG52xTkEfG4VvZjWXzfbjsbGcr0ipvT8Zs6nfK7rOOHMZ9mG5oBnGsq2iMHT8S3PE+INXuyVxtnEE5Z9c8W/e2Qv/MXfd7X3Z4eeCC2e4aqss4cQ38rTwFi9Lf+eKsspg/vjhbX/d2LgzO/Rccv5fS6cR0y017szwFpM5xyzMWBgruG3D1+59/fWXs+PONRdsDTPFFpW0CY3pqdpr60qWVjiUG46cHJn9hmoLxMXSQxi5OH4zcvbYKrylS6+ZVuALPFJTNiNeGyhnhXNvWJYd9rFCcRf91mtzJHxW24DXbHnJ7y8pzo75WCFLcmNljlu9vrTiNgBydvu55MJV6SnIslypABuqfL6HGnt7U1/96ledlNKFjBE/55wKghDlnCcJQTHnCIsiaQOgapqxUhBwABBlxoROSrVqxhgnRLQQwlKMsVFA9HDO04oi7nrggQf0C1a0pmIYRjhjGHt643ENAKqrqxljLCbL0phh0B5BMEYpJX2ZTLqVEJ4ghIRFURxOp1PthJAkY4JKiDqiaVqCUtpuGNKgIBhpzk1RQrQxxvRBSZLG/9SF/MeS/wE3HOXCG07uiwAAAABJRU5ErkJggg=="),auto;
+		} */
+    </style>
+<script type="text/javascript">
+	$j('.nav-4-2').remove();
+</script>
+        <div class="main-container col1-layout">
+			            <div class="main">            
+                <div class="col-main">
+                                        <div class="booking-progress">
+	<div class="page-title">
+		<h1>Booking Online</h1>
+	</div>
+
+	<div class="top-content">
+		<ol class="products-list" id="products-list">
+			<li class="item">
+				<div class="product-shop">
+					<div class="f-fix">
+						<div class="product-primary">
+							<p>CGV Hà Nội Centerpoint | Cinema 1 | Số ghế (<em>38</em>/190)</p>
+							<p>18/12/2026 20:00 ~ 18/12/2026 23:00</p>
+						</div>
+						
+						<div class="product-secondary">
+							<div class="countexpire">
+								<h3>Countdown Clock</h3>
+								<div id="countdown"></div>
+							</div>
+						</div>
+						
+											</div>
+				</div>
+			</li>
+		</ol>
+	</div>
+
+		<div class="main-content">
+		<ul class="progress">
+			<li class="booking-step">
+				<label class="h1">Người / Ghế</label>
+				
+				<div class="ticketbox">
+					<div class="screen"><span class="text-screen">Phòng chiếu</span></div>
+															
+											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200201" price="79000">
+								A16							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200301" price="79000">
+								A15							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200401" price="79000">
+								A14							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200501" price="79000">
+								A13							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200601" price="79000">
+								A12							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200701" price="79000">
+								A11							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200801" price="79000">
+								A10							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00200901" price="79000">
+								A9							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201001" price="79000">
+								A8							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201101" price="79000">
+								A7							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201201" price="79000">
+								A6							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201301" price="79000">
+								A5							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201401" price="79000">
+								A4							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201501" price="79000">
+								A3							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201601" price="79000">
+								A2							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00201701" price="79000">
+								A1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300201" price="79000">
+								B16							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300301" price="79000">
+								B15							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300401" price="79000">
+								B14							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300501" price="79000">
+								B13							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300601" price="79000">
+								B12							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300701" price="79000">
+								B11							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300801" price="79000">
+								B10							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00300901" price="79000">
+								B9							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301001" price="79000">
+								B8							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301101" price="79000">
+								B7							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301201" price="79000">
+								B6							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301301" price="79000">
+								B5							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301401" price="79000">
+								B4							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301501" price="79000">
+								B3							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301601" price="79000">
+								B2							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00301701" price="79000">
+								B1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00400201" price="79000">
+								C16							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00400301" price="79000">
+								C15							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00400401" price="79000">
+								C14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								C3							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00401601" price="79000">
+								C2							</div>
+											
+					
+																							
+																														
+																																																					
+																			
+																																			
+														                            																						<div class="seat seat-standard active" onclick="selectedseats(this)" zone="Thường" loc="00401701" price="79000">
+								C1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								D1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								E2							</div>
+											
+					
+																							
+																														
+																																																																											
+																			
+																																			
+														                            																						<div class="seat seat-vip active" onclick="selectedseats(this)" zone="Vip" loc="00601701" price="79000">
+								E1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								F1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								G1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								H1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J12							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								J1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								K1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L16							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L15							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								L1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M14							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M13							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M12							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M11							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M10							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M9							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M8							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M7							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M6							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M5							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M4							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M3							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M2							</div>
+											
+					
+																							
+																																													
+																			
+																																			
+							                                																						<div class="seat seat-disable disable">
+								M1							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>											<div class="row">						
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+																							
+																									
+													<div class="seat empty">
+								Q88							</div>
+											
+					
+						</div>									</div>
+			
+				<div class="ticketbox-notice">
+					<div class="iconlist">
+						<div class="icon checked">Checked</div>
+						<div class="icon occupied">Đã chọn</div>
+						<div class="icon unavailable">Không thể chọn</div>
+					</div>
+						
+					<div class="iconlist">
+																<div class="icon zone-standard" title="Standard">
+							Thường						</div>
+																						<div class="icon zone-vip" title="VIP">
+							VIP						</div>
+																</div>
+				</div>
+			</li>
+			
+						<li class="booking-step">
+				<label class="h1">Bắp Nước</label>
+				<ol class="products-list" id="products-list">
+																			<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6b24bdd2230de_1797570002.png" alt="DOOMSDAY CUP COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">DOOMSDAY CUP COMBO</div>
+																<div class="desc std">01 Ly Doomsday
+01 Bắp ngọt lớn
+01 Nước ngọt siêu lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">359.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="DOOMSDAY CUP COMBO" class="button fml112986" onclick="selectedcons(this)" prd="112986" price="359000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="DOOMSDAY CUP COMBO" class="button fml112986" onclick="selectedcons(this)" prd="112986" price="359000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6b24bc50516df_1797569616.png" alt="DOOMSDAY PIN COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">DOOMSDAY PIN COMBO</div>
+																<div class="desc std">01 Bộ Pin Doomsday
+01 Bắp ngọt lớn
+01 Nước ngọt siêu lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">249.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="DOOMSDAY PIN COMBO" class="button fml112988" onclick="selectedcons(this)" prd="112988" price="249000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="DOOMSDAY PIN COMBO" class="button fml112988" onclick="selectedcons(this)" prd="112988" price="249000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6af5b2a8c7023_1794486953.png" alt="HUNGER GAMES BUCKET COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">HUNGER GAMES BUCKET COMBO</div>
+																<div class="desc std">01 Xô đựng bắp Hunger Games
+01 Bắp ngọt lớn
+01 Nước ngọt siêu lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">219.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="HUNGER GAMES BUCKET COMBO" class="button fml112777" onclick="selectedcons(this)" prd="112777" price="219000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="HUNGER GAMES BUCKET COMBO" class="button fml112777" onclick="selectedcons(this)" prd="112777" price="219000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6b24ba38af425_1797569081.png" alt="XMAS COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">XMAS COMBO</div>
+																<div class="desc std">TẶNG LY ĐỔI MÀU
+01 Ly nhân vật bất kỳ
+01 Nước ngọt siêu lớn
+01 Bắp ngọt lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">239.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="XMAS COMBO" class="button fml112798" onclick="selectedcons(this)" prd="112798" price="239000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="XMAS COMBO" class="button fml112798" onclick="selectedcons(this)" prd="112798" price="239000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6b24ba46e4276_1797569095.png" alt="COMBO OF THE MONTH" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">COMBO OF THE MONTH</div>
+																<div class="desc std">TẶNG THẺ QUÀ TẶNG 50K
+01 Ly nhân vật
+01 Nước ngọt lớn + 01 Bắp ngọt lớn
+02 Kitkat</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">249.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="COMBO OF THE MONTH" class="button fml112799" onclick="selectedcons(this)" prd="112799" price="249000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="COMBO OF THE MONTH" class="button fml112799" onclick="selectedcons(this)" prd="112799" price="249000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/69f39aa816d4c_1777572520.png" alt="P CGV COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">P CGV COMBO</div>
+																<div class="desc std">FREE ĐỔI VỊ CARAMEL ONLINE
+01 Bắp ngọt lớn
+02 Nước ngọt siêu lớn
+01 Snack
+
+**Sản phẩm snack sẽ phụ thuộc vào loại snack hiện có tại từng rạp.</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">135.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="P CGV COMBO" class="button fml104312" onclick="selectedcons(this)" prd="104312" price="135000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="P CGV COMBO" class="button fml104312" onclick="selectedcons(this)" prd="104312" price="135000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/69ef60b5b7556_1777295542.png" alt="BT21 VN SINGLE" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">BT21 VN SINGLE</div>
+																<div class="desc std">01 Ly BT21 Vietnam Edition
+01 Nước ngọt siêu lớn
+01 Bắp ngọt lớn
+
+Tùy chọn mẫu, mẫu ly nhân vật phụ thuộc vào số lượng tại rạp.</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">299.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="BT21 VN SINGLE" class="button fml110348" onclick="selectedcons(this)" prd="110348" price="299000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="BT21 VN SINGLE" class="button fml110348" onclick="selectedcons(this)" prd="110348" price="299000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6afe77c9141ee_1795061705.png" alt="Online_COMBO 159K" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">Online_COMBO 159K</div>
+																<div class="desc std">02 Bắp ngọt
+03 Nước ngọt lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">159.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="Online_COMBO 159K" class="button fml112618" onclick="selectedcons(this)" prd="112618" price="159000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="Online_COMBO 159K" class="button fml112618" onclick="selectedcons(this)" prd="112618" price="159000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6afe77ebd92da_1795061740.png" alt="Online_COMBO 189K" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">Online_COMBO 189K</div>
+																<div class="desc std">02 Bắp ngọt
+04 Nước ngọt lớn
+01 Snack</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">189.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="Online_COMBO 189K" class="button fml112617" onclick="selectedcons(this)" prd="112617" price="189000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="Online_COMBO 189K" class="button fml112617" onclick="selectedcons(this)" prd="112617" price="189000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6ac84ae21c990_1791511266.png" alt="CAT IN THE HAT COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">CAT IN THE HAT COMBO</div>
+																<div class="desc std">01 Ly Cat In The Hat 
+01 Nước ngọt + 01 Bắp ngọt
+*Ly không kèm ống hút</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">239.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="CAT IN THE HAT COMBO" class="button fml112602" onclick="selectedcons(this)" prd="112602" price="239000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="CAT IN THE HAT COMBO" class="button fml112602" onclick="selectedcons(this)" prd="112602" price="239000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/69f45f0c2e813_1777622796.png" alt="NCT SPECIAL DEAL" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">NCT SPECIAL DEAL</div>
+																<div class="desc std">01 Ly nhân vật NCT 127 hoặc NCT Dream
+01 Bắp ngọt lớn
+01 Nước ngọt siêu lớn
+*Mẫu ly nhân vật phụ thuộc vào số lượng tại rạp</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">219.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="NCT SPECIAL DEAL" class="button fml110353" onclick="selectedcons(this)" prd="110353" price="219000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="NCT SPECIAL DEAL" class="button fml110353" onclick="selectedcons(this)" prd="110353" price="219000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/6b24ba1ea92a6_1797569055.png" alt="SPECIAL DRINK COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">SPECIAL DRINK COMBO</div>
+																<div class="desc std">01 phần bắp ngọt
+01 nước pha chế (Xoài đào, Trà sữa,...)</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">110.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="SPECIAL DRINK COMBO" class="button fml112998" onclick="selectedcons(this)" prd="112998" price="110000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="SPECIAL DRINK COMBO" class="button fml112998" onclick="selectedcons(this)" prd="112998" price="110000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/69f39a72611a4_1777572466.png" alt="P MY COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">P MY COMBO</div>
+																<div class="desc std">FREE ĐỔI VỊ CARAMEL ONLINE
+01 Bắp ngọt lớn
+01 Nước ngọt siêu lớn
+01 Snack
+
+**Sản phẩm snack sẽ phụ thuộc vào loại snack hiện có tại từng rạp.</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">115.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="P MY COMBO" class="button fml104311" onclick="selectedcons(this)" prd="104311" price="115000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="P MY COMBO" class="button fml104311" onclick="selectedcons(this)" prd="104311" price="115000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																								<li class="item last" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/69f39baf74edf_1777572783.png" alt="CGV COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">CGV COMBO</div>
+																<div class="desc std">FREE ĐỔI VỊ CARAMEL ONLINE
+01 Bắp ngọt lớn
+02 Nước ngọt siêu lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">125.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="CGV COMBO" class="button fml103799" onclick="selectedcons(this)" prd="103799" price="125000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="CGV COMBO" class="button fml103799" onclick="selectedcons(this)" prd="103799" price="125000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+																				</ol>
+						<ol class="products-list" id="products-list">
+															<li class="item first" >
+						<img src="https://static-cgv.vncdn.vn/media/concession/web/69f39cce45180_1777573070.png" alt="MY COMBO" class="product-image" />
+						
+						<div class="product-shop">
+							<div class="f-fix">
+								<div class="product-primary">MY COMBO</div>
+																<div class="desc std">FREE ĐỔI VỊ CARAMEL ONLINE
+01 Bắp ngọt lớn
+01 Nước ngọt siêu lớn</div>
+								
+								<div class="desc">
+									<div class="price-box">
+										<span class="label">Giá:</span>
+										<span class="price">95.000,00 ₫</span>									</div>
+																											<div class="action">
+										<div title="MY COMBO" class="button fml103793" onclick="selectedcons(this)" prd="103793" price="95000">-</div>
+										<div class="input-text qty button">0</div>
+										<div title="MY COMBO" class="button fml103793" onclick="selectedcons(this)" prd="103793" price="95000">+</div>
+										
+									</div>
+																	</div>
+							</div>
+						</div>
+					</li>
+													</ol>
+			</li>
+					</ul>
+	</div>
+	
+	<div class="bottom-content">
+		<div class="format-bg-top"></div>
+		
+		<a class="btn-left" href="javascript: void(0);" title="Previous">Previous</a>
+		
+		<div class="minicart-wrapper">
+			<ul>
+				<li class="item first" xmlns="http://www.w3.org/1999/html">
+					<div class="product-details">
+						<table class="info-wrapper">
+							<colgroup>
+								<col width="40%"/>
+								<col/>
+							</colgroup>
+							<tbody>
+								<tr>
+									<td>
+										<img src="https://static-cgv.vncdn.vn/media/catalog/product/cache/1/thumbnail/dc33889b0f8b5da88052ef70de32f1cb/0/3/03_ap_payoff_1sht_notitle_vie.jpg" alt="AVENGERS: NGÀY TẬN THẾ" />
+									</td>									
+									<td>
+										<table class="info-wrapper">
+											<tr><td class="label">AVENGERS: NGÀY TẬN THẾ</td></tr>
+											<tr><td class="label">2D</td></tr>
+											<tr><td class="label">T13</td></tr>
+										</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</li>
+			
+				<li class="item" xmlns="http://www.w3.org/1999/html">
+					<div class="product-details">
+						<table class="info-wrapper">							
+							<tbody>
+								<tr>
+									<td class="label">Rạp</td>
+									<td>CGV Hà Nội Centerpoint</td>
+								</tr>
+								<tr>
+									<td class="label">Suất chiếu</td>
+									<td>
+									20:00, 18/12/2026</td>
+								</tr>
+								<tr>
+									<td class="label">Phòng chiếu</td>
+									<td>Cinema 1</td>
+								</tr>
+								<tr class="block-seats" style="display: none;">
+									<td class="label">Ghế</td>
+									<td class="data"></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</li>
+				
+				<li class="item" xmlns="http://www.w3.org/1999/html">
+					<div class="product-details">
+						<table class="info-wrapper">
+							<thead>
+								<tr class="block-box">
+									<td class="label">Tên phim</td>
+									<td class="price"><span class="price">0,00 ₫</span></td>
+									<td class="data">
+										<div class="truncated">
+											<div class="truncated_full_value"></div>
+											<a href="javascript: void(0);" onclick="return false;" class="details">I</a>
+										</div>
+									</td>
+								</tr>
+							</thead>
+							
+							<tbody>
+								<tr class="block-con">
+									<td class="label">Combo</td>
+									<td class="price"><span class="price">0,00 ₫</span></td>
+									<td class="data">
+										<div class="truncated">
+											<div class="truncated_full_value"></div>
+											<a href="javascript: void(0);" onclick="return false;" class="details">I</a>
+										</div>
+									</td>
+								</tr>
+							</tbody>
+							
+							<tfoot class="block-price">
+								<tr>
+									<td class="label">Tổng</td>
+									<td class="price" colspan="2"><span class="price">0,00 ₫</span></td>
+								</tr>
+							</tfoot>
+						</table>
+					</div>
+				</li>
+			</ul>
+		</div>
+		
+		<a class="btn-right box" href="javascript: void(0);" title="Tiếp theo">Tiếp theo</a>
+		
+		<div class="format-bg-bottom"></div>
+	</div>
+</div>
+
+<div id="loading-mask" style="left: -2px; top: 0px;">
+	<p class="loader" id="loading_mask_loader">
+		<img src="https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/ajax-loader.gif" alt="Loading...">
+		<br>Đang tải thông tin...	</p>
+</div>
+<div id="confirmOverlay">
+	<div id="confirmBox">
+		<h3>Thông tin vé</h3>
+	    <div class="message">Tôi xác nhận mua vé cho người xem từ đủ 13 tuổi trở lên và đồng ý cung cấp giấy tờ tùy thân để xác thực độ tuổi người xem, tham khảo <a href='https://www.cgv.vn/default/terms-use/'>quy định</a> của Bộ Văn Hóa, Thể Thao và Du Lịch, CGV không được phép phục vụ khách hàng dưới 16 tuổi cho các suất chiếu kết thúc sau 23:00. CGV sẽ không hoàn tiền nếu người xem không đáp ứng đủ điều kiện.</div>
+	    <span class="button no">Hủy</span>
+	    <span class="button yes">Đồng ý</span>
+	</div>
+</div>
+    <script type='text/javascript'>
+//<![CDATA[
+	var prname = "9860_AVENGERS: NGÀY TẬN THẾ";
+	smartech('dispatch','Select_Seats_Web',{'prname':prname});
+	
+	var x;
+	var box = {};
+	var con = {};
+	var fseats = {};
+	var msg_family = '';
+	var boxprice = boxlimit = conprice = 0;
+	var seq = 15435005;
+	var site = '046';
+	var dy = '20261218';
+	var limit_cbo = 0;
+
+$j(document).ready(function() {
+
+if ($j(".selection_bubble_root").length > 0) {
+
+     $j(".selection_bubble_root").remove();
+
+}
+
+if ($j(".hanzii-flag-extension").length > 0) {
+
+     $j(".hanzii-flag-extension").remove();
+
+}
+
+if ($j(".icon").length > 0) {
+
+     $j(".icon").remove();
+
+}
+
+});
+	
+	function selectedseats(obj) {
+		if($j('.seat').hasClass('checked')) {
+			if($j(obj).attr('zone') != $j('.seat.checked').attr('zone')){
+				alert('Vui lòng chọn tất cả ghế cùng loại');
+				return;
+			}
+		}
+
+		if(!$j(obj).hasClass('checked')) {
+			if($j(obj).attr('spec')) {
+				if(boxlimit < 7) {
+					var data = $j('.ticketbox .seat.active');
+					$j(data).each(function() {
+						if($j(obj).attr('spec') == $j(this).attr('spec')) {
+							$j(this).addClass('checked');
+							boxlimit += 1;
+						}
+						
+					});
+				} else {
+					alert('Bạn có thể chọn tối đa 8 ghế');
+				}
+			} else {
+				
+				if(boxlimit < 8) {
+					$j(obj).addClass('checked');
+					boxlimit += 1;
+				} else {
+					alert('Bạn có thể chọn tối đa 8 ghế');
+				}
+			}
+		} else {
+			if($j(obj).attr('spec')) {
+				var data = $j('.ticketbox .seat.checked');
+				$j(data).each(function() {
+					if($j(obj).attr('spec') == $j(this).attr('spec')) {
+						$j(this).removeClass('checked');
+						boxlimit -= 1;
+					}					
+				});
+			} else {
+				$j(obj).removeClass('checked');
+				boxlimit -= 1;
+			}				
+		}
+		
+		box = {};
+		boxprice = 0;
+		fseats = {};
+		ftickets = 0;
+		var columns = $j('.ticketbox .seat.checked');
+		$j(columns).each(function() {
+			if (typeof box[$j(this).attr('zone')] == 'undefined') box[$j(this).attr('zone')] = {};
+
+			box[$j(this).attr('zone')][$j(this).attr('loc')] = {
+				label: $j(this).text().replace(/\s/g,''),
+				price: parseInt($j(this).attr('price'))
+			};
+
+		});
+		
+		var htmlbox;		
+		if(Object.keys(box).length > 0) {
+			var label = {};
+			htmlbox = '<dl class="item-options">';
+			for (var key in box) {
+				if (box.hasOwnProperty(key)) {
+					var qty = 0;
+					$j.each(box[key], function( index, value ) {
+						if(!label[key]) {
+							label[key] = value.label;
+						} else {
+							label[key] += ', '+value.label;
+						}
+						
+						if(value.price > 0) boxprice += value.price;
+						qty += 1;
+					});
+					htmlbox += '<dt>'+key+'</dt>';
+					htmlbox += '<dd>'+qty+'</dd>';
+				}
+			}
+			htmlbox += '</dl>';
+			
+			var html;
+			$j.each(label, function( index, value ) {
+				if(!html) {
+					html = '<span style="clear: both; float: left;">'+index+'</span>';					
+				} else {
+					html += '<span style="clear: both; float: left;">'+index+'</span>';
+				}
+				html += '<span style="clear: both; float: left;">'+value+'</span>';
+			});
+			
+			$j('.minicart-wrapper .block-seats .data').html(html);
+			$j('.block-seats').show();
+		} else {
+			$j('.minicart-wrapper .block-seats .data').empty();
+			$j('.block-seats').hide();
+		}
+		$j('.minicart-wrapper .block-box .data .truncated_full_value').empty();
+		$j('.minicart-wrapper .block-box .data .truncated_full_value').html(htmlbox);
+		$j('.minicart-wrapper .block-box .price').html(formatCurrency(boxprice, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));
+		$j('.minicart-wrapper .block-price .price').html(formatCurrency(boxprice + conprice, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));
+	}
+	
+	function checkleftright(columns) {
+		var seat, seatcheck;
+		var checkcount = checkleft = checkright = checkempty = 0;
+		$j(columns).each(function() {
+			var next = $j(this).next();
+			var prev = $j(this).prev();
+			if(next.hasClass('active') && !next.hasClass('checked') && prev.hasClass('active') && !prev.hasClass('checked') && (next.next().hasClass('checked') || next.next().hasClass('disable') || next.next().hasClass('empty') || prev.prev().hasClass('checked') || prev.prev().hasClass('disable') || prev.prev().hasClass('empty') )) {
+				seat = next.text();
+			  	return false;
+			}
+			if(prev.hasClass('active') && !prev.hasClass('checked') && prev.prev().hasClass('checked')) {
+				seat = prev.text();
+			  	return false;
+			}
+			if(next.hasClass('active') && !next.hasClass('checked') && (next.next().hasClass('disable') || next.next().hasClass('empty'))) {
+				seatcheck = next.text();
+			  	checkcount++;
+			  	checkright++;
+			}
+
+			if(prev.hasClass('active') && !prev.hasClass('checked') && (prev.prev().hasClass('disable') || prev.prev().hasClass('empty'))) {
+				seatcheck = prev.text();
+			  	checkcount++;
+			  	checkleft++;
+			}
+			if(next.hasClass('active') && !next.hasClass('checked') && next.next().hasClass('active') && !next.next().hasClass('checked')) {
+				seatcheck = next.text();
+				checkempty++;
+			}
+			if(prev.hasClass('active') && !prev.hasClass('checked') && prev.prev().hasClass('active') && !prev.prev().hasClass('checked')) {
+				seatcheck = prev.text();
+				checkempty++;
+			}
+		});
+		if(checkcount>=2 ){
+		 	seat = seatcheck;
+		 	return seat;
+	 	}
+	 	if(checkempty>0 &&(checkleft>0 || checkright>0)){
+		 	seat = seatcheck;
+		 	return seat;
+	 	}
+		return seat;
+	}
+
+	function selectedcons(obj) {
+		conprice = 0;
+		if($j(obj).text().replace(/\s/g,'') == '+'){
+			if(show_hide==0 && ($j(obj).attr('data')=='check' || $j(obj).attr('data')=='check')){
+				alert(msg_family);
+				return;
+			}
+			var qty = parseInt($j(obj).prev().text());
+			qty_dsc = qty;
+			if($j(obj).attr('data')=='check' || $j(obj).attr('data')=='check'){
+				if(qty== $j('#'+$j(obj).attr('name')).attr('mzcbo'))
+				{
+					var txt_msg_vi = 'Bạn chỉ được chọn tối đa '+ qty + ' hạng mục';
+					var txt_msg_en = 'You only choose maximum '+ qty + ' item';
+					alert(''+ txt_msg_vi + '');return;
+				}
+			}
+			if(qty < 4) {
+				qty += 1;
+				$j(obj).prev().text(qty);
+				con[$j(obj).attr('prd')] = {
+					id: $j(obj).attr('prd'),
+					name: $j(obj).attr('title'),
+					qty: qty,
+					price: parseInt($j(obj).attr('price'))					
+				};
+			}
+		} else {
+			var qty = parseInt($j(obj).next().text());
+
+			if(qty > 0) {				
+				qty -= 1;
+				$j(obj).next().text(qty);
+				con[$j(obj).attr('prd')] = {
+					id: $j(obj).attr('prd'),
+					name: $j(obj).attr('title'),
+					qty: qty,
+					price: parseInt($j(obj).attr('price'))					
+				};
+			}
+		}
+		
+		var htmlcon;
+		if(Object.keys(con).length > 0) {			
+			htmlcon = '<dl class="item-options">';
+			$j.each(con, function( index, value ) {
+				if(value.qty > 0) {
+					htmlcon += '<dt>'+value.name+'</dt>';
+					htmlcon += '<dd>'+value.qty+'</dd>';
+					conprice += (value.qty * value.price);
+				}
+			});
+			htmlcon += '</dl>';			
+		}
+		$j('.minicart-wrapper .block-con .data .truncated_full_value').empty();
+		$j('.minicart-wrapper .block-con .data .truncated_full_value').html(htmlcon);
+		
+		for (var key in box) {
+			if (box.hasOwnProperty(key)) {
+				var ticket_qty = 0;
+				$j.each(box[key], function( index, value ) {
+					ticket_qty += 1;
+				});
+			}
+		}
+		var new_ticket_price = 0;
+		var check_attr = $j(obj).attr('data');
+		if ((typeof check_attr !== typeof undefined && check_attr !== false)) {
+			var new_ticket_price = parseInt($j(obj).siblings('.qty').text())*parseInt( $j('#'+$j(obj).attr('name')).attr('name'))*parseInt($j('#'+$j(obj).attr('name')).attr('item'));
+		}else{
+			var check_attr = $j('.action .button').attr('data');
+			if ((typeof check_attr !== typeof undefined && check_attr !== false)) {
+				$j('.package').each(function(index,pack_item){
+					if(parseInt($j('.desc .action .button.'+$j(pack_item).attr('id')).siblings('.qty').text())>0 ) {
+						new_ticket_price += parseInt($j('.desc .action .button.'+$j(pack_item).attr('id')).siblings('.qty').text()) * parseInt($j(pack_item).attr('name'))*parseInt($j(pack_item).attr('item'));
+					}
+				});
+			}
+		}
+
+		$j('.minicart-wrapper .block-box .price').html(formatCurrency(boxprice - new_ticket_price, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));	
+		$j('.minicart-wrapper .block-con .price').html(formatCurrency(conprice, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));
+		$j('.minicart-wrapper .block-price .price').html(formatCurrency(boxprice + conprice - new_ticket_price, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));
+		
+	}	
+
+	var show_hide = 0;
+		$j('.booking-progress .progress').cycle({
+		allowWrap: false,
+		autoHeight: 'container',
+		slides: '> li',
+		timeout: 0,
+		fx: 'scrollHorz',
+		log: false
+	});
+	
+	function doConfirm(msg, yesFn, noFn) {
+	    var confirmBox = $j("#confirmBox");
+	    //confirmBox.find(".message").text(msg);
+	    confirmBox.find(".yes,.no").unbind().click(function () {
+	        confirmBox.hide();
+	    });
+	    confirmBox.find(".yes").click(yesFn);
+	    confirmBox.find(".no").click(noFn);
+	    confirmBox.show();
+	}
+	
+	$j( '.btn-right' ).on( 'click', function() {		
+		if(Object.keys(box).length > 0) {
+			if($j(this).hasClass('con')) {
+				if(Object.keys(con).length > 0) {
+					$j.ajax({
+						type: 'POST',
+						dataType: 'json',
+						data: {product: 9860, site: site, dy: dy, con: con},
+						timeout: 5000,
+						url: 'https://www.cgv.vn/default/cinemas/booking/ajaxupdate/',
+						beforeSend: function(){ $j('#loading-mask').show(); }
+					}).done(function(result) {
+						if (result.success) {
+							window.location.href = 'https://www.cgv.vn/default/cinox/sales/payment/';
+						} else {
+							alert(result.error);
+							if(result.redirect) window.location.href = result.redirect;
+						}
+						$j('#loading-mask').hide();
+					}).error(function() {
+						location.reload();
+					});
+				} else {
+					$j('#loading-mask').show();
+					window.location.href = 'https://www.cgv.vn/default/cinox/sales/payment/';
+				}
+			} else {
+				var columns = $j('.ticketbox .seat.checked');
+				var leftright = checkleftright(columns);
+				if(leftright) {
+					alert('Vui lòng không chừa 1 ghế trống bên trái hoặc bên phải của các ghế bạn đã chọn.');
+				} else {
+					//var grade_age = '13';
+					
+						$j("#confirmOverlay").show();
+
+						doConfirm("Tôi xác nhận mua vé cho người xem từ đủ 13 tuổi trở lên và đồng ý cung cấp giấy tờ tùy thân để xác thực độ tuổi người xem, tham khảo <a href='https://www.cgv.vn/default/terms-use/'>quy định</a> của Bộ Văn Hóa, Thể Thao và Du Lịch, CGV không được phép phục vụ khách hàng dưới 16 tuổi cho các suất chiếu kết thúc sau 23:00. CGV sẽ không hoàn tiền nếu người xem không đáp ứng đủ điều kiện.", function yes() {
+							//alert('confirm');
+							$j("#confirmOverlay").hide();
+							clearInterval(x);
+							$j.ajax({
+								type: 'POST',
+								dataType: 'json',
+								data: {product: 9860, seq: seq, site: site, dy: dy, box: box},
+								timeout: 5000,
+								url: 'https://www.cgv.vn/default/cinemas/booking/ajaxadd/',
+								beforeSend: function(){ $j('#loading-mask').show(); }
+							}).done(function(result) {
+								if (result.success) {
+									if(result.apply.same_zone == 0){
+										alert('Vui lòng chọn tất cả ghế cùng loại');
+										 $j('#loading-mask').hide();
+										return;
+									}
+									$j('#countdown').empty();
+									$j('.countexpire').show();
+									$j('.booking-progress .progress').cycle('next');
+									$j('.btn-right').removeClass('box');
+									$j('.btn-right').addClass('con');
+									$j('html, body').animate({ scrollTop: 0 }, 'slow');
+									
+
+									var ticket_qty = 0;
+									var total_ticket_price = 0;
+									for (var key in box) {
+										if (box.hasOwnProperty(key)) {
+											$j.each(box[key], function( index, value ) {
+												ticket_qty += 1;
+												total_ticket_price += value.price;
+											});
+										}
+									}
+									if(result.apply.status==0){
+										$j('.package').each(function(index,item){
+											var qty = $j(item).attr('name');
+											var price = $j(item).attr('item');
+											var pack_price = $j(item).attr('initprice');
+											var price_per_ticket = total_ticket_price/ticket_qty;
+											var init_price = parseInt(pack_price) + parseInt(price_per_ticket)*parseInt(qty);
+											var number_combo = (result.apply.limit_combo - (result.apply.limit_combo%qty))/qty;
+											var discount = init_price - (qty*price);
+											limit_cbo = number_combo;
+											$j(item).closest('.desc').children('.price-box').first().children('.price').attr('price',init_price);
+											$j(item).closest('.desc').children('.price-box').first().children('.price').html(init_price.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")+' đ');
+											$j(item).closest('.desc').children('.price-box').first().children('.price').addClass('except-selected');
+											$j(item).html(discount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")+' đ' );
+
+											var discount_ticket = parseInt($j(item).attr('item'));
+											if (number_combo==1)
+												var final_price = (parseInt($j(item).attr('initprice'))*number_combo) - (number_combo*qty*discount_ticket);
+											else
+												var final_price = (parseInt($j(item).attr('initprice'))*number_combo);
+
+										 });
+										show_hide = 0;
+										msg_family = result.apply.msg;
+									}else{
+										show_hide = 1;
+										$j('.package').each(function(index,item){
+											var qty = $j(item).attr('name');
+											var price = $j(item).attr('item');
+											var pack_price = $j(item).attr('initprice');
+											var price_per_ticket = total_ticket_price/ticket_qty;
+											var init_price = parseInt(pack_price) + parseInt(price_per_ticket)*parseInt(qty);
+
+											var number_combo = (result.apply.limit_combo - (result.apply.limit_combo%qty))/qty;
+											var discount = init_price - (qty*price);
+											limit_cbo = number_combo;
+											$j(item).attr('mzcbo',number_combo);
+											$j(item).closest('.desc').children('.price-box').first().children('.price').attr('price',init_price);
+											$j(item).closest('.desc').children('.price-box').first().children('.price').html(init_price.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")+' đ');
+											$j(item).closest('.desc').children('.price-box').first().children('.price').addClass('except-selected');
+											var con_price = parseInt($j(item).attr('initprice'))*number_combo;
+											$j(item).html(discount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")+' đ' );
+											
+											var final_price = discount - boxprice;
+											var discount_ticket = parseInt($j(item).attr('item'));
+										});
+									}
+
+
+									// Update the count down every 1 second
+									var countDownDate = new Date();
+									countDownDate.setMinutes(countDownDate.getMinutes() + 5);
+									x = setInterval(function() {
+										var now = new Date().getTime();
+										var distance = countDownDate - now;
+										var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+										var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+										document.getElementById("countdown").innerHTML = '<div><span class="cgvminutes">' +minutes + '</span>'+ '<div class="smalltext">Minutes</div></div>' + ' <div><span class="cgvseconds">' + seconds + '</span>' + '<div class="smalltext">Seconds</div></div>';
+										if ((minutes == 0) && (seconds==0)) {
+											clearInterval(x);
+											$j.ajax({
+												type: 'POST',
+												dataType: 'json',
+												timeout: 5000,
+												url: 'https://www.cgv.vn/default/cinemas/booking/ajaxdelete/',
+												beforeSend: function(){ $j('#loading-mask').show(); }
+											}).done(function(result) {
+												if (result.success) {											
+													$j('.countexpire').hide();
+													$j('.btn-right').removeClass('con');
+													$j('.btn-right').addClass('box');
+													$j('.booking-progress .progress').cycle('prev');
+												} else {
+													alert(result.error);
+													if(result.redirect) window.location.href = result.redirect;
+												}
+												$j('#loading-mask').hide();
+											}).error(function() {
+												location.reload();
+											});
+										}
+									}, 1000);
+								} else {
+									alert(result.error);
+									if(result.redirect) window.location.href = result.redirect;
+								}
+								$j('#loading-mask').hide();
+							}).error(function() {
+								location.reload();
+							});
+						}, function no() {
+							//alert('you  confirmed');
+							$j("#confirmOverlay").hide();
+							// do nothing
+						});
+				}
+			}
+		} else {
+			alert('Please choose your seats first.');
+		}
+	});
+	
+	$j( '.btn-left' ).on( 'click', function() {		
+		$j.ajax({
+			type: 'POST',
+			dataType: 'json',
+			timeout: 5000,
+			url: 'https://www.cgv.vn/default/cinemas/booking/ajaxdelete/',
+			beforeSend: function(){ $j('#loading-mask').show(); }
+		}).done(function(result) {
+			clearInterval(x);
+			if (result.success) {				
+				$j('#countdown').empty();
+				$j('.countexpire').hide();
+				$j('.btn-right').removeClass('con');
+				$j('.btn-right').addClass('box');
+				$j('.booking-progress .progress').cycle('prev');
+				$j('.block-con .price').html('0 đ');
+				$j('.action .qty').html(0);
+				conprice = 0;
+				con = {};
+				$j('.block-box .price').html(formatCurrency(boxprice, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));
+				$j('.block-price .price').html(formatCurrency(boxprice, {"pattern":"%s\u00a0\u20ab","precision":2,"requiredPrecision":2,"decimalSymbol":",","groupSymbol":".","groupLength":3,"integerRequired":1}));
+			} else {
+				alert(result.error);
+				if(result.redirect) window.location.href = result.redirect;
+			}
+			$j('#loading-mask').hide();
+		}).error(function() {
+			location.reload();
+		});		
+	});
+	//]]>
+</script>
+
+<style>
+#confirmOverlay{
+    display: none;
+    width:100%;
+    height:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    background:url('ie.png');
+    background: -moz-linear-gradient(rgba(11,11,11,0.1), rgba(11,11,11,0.6)) repeat-x rgba(11,11,11,0.2);
+    background:-webkit-gradient(linear, 0% 0%, 0% 100%, from(rgba(11,11,11,0.1)), to(rgba(11,11,11,0.6))) repeat-x rgba(11,11,11,0.2);
+    z-index:100000;
+}
+#confirmBox
+{
+    background-color: #eee;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    position: fixed;
+    width: 300px;
+    left: 50%;
+    margin-left: -150px;
+    padding: 6px 8px 8px;
+    box-sizing: border-box;
+    text-align: center;
+    top: 30%;
+    z-index: 999;
+}
+#confirmBox h3{
+	margin-top:5px;
+}
+#confirmBox .button {
+    display: inline-block;
+    border-radius: 3px;
+    border: 1px solid #aaa;
+    padding: 2px;
+    text-align: center;
+    text-transform: capitalize;
+    width: 80px;
+    cursor: pointer;
+}
+#confirmBox .button.no{
+	background: #ddd;
+	color: #000;
+}
+#confirmBox .button:hover
+{
+    background-color: #ddd;
+    color:#000;
+}
+#confirmBox .message
+{
+    text-align: left;
+    margin: 20px 0;
+}
+/* ============================================ *
+ * Regular
+ * ============================================ */
+.booking-progress {
+    width: 100%;
+	border: 2px solid #d4d3c9;
+    #background-color: #F2F0E4;
+	display: block;
+}
+.booking-progress .main-content{   
+    white-space: nowrap;
+}
+.col-main .page-title {
+	margin-top: 0px;
+	text-align: center;
+	padding: 5px;
+	background: #231d1c;
+	width: 100%;
+}
+.col-main .page-title h1 {
+	text-transform: uppercase;
+	color: #fff;
+	line-height: 32px;
+	padding: 0;
+    margin: 0;
+}
+
+/* ============================================ *
+ * Top content
+ * ============================================ */
+.top-content {
+    width: 100%;
+    padding: 10px;
+    border-bottom: 2px solid #d4d3c9;
+    background: #fff1ce;
+	margin-bottom: 20px;
+	overflow: hidden;
+}
+.top-content .products-list {
+	width: 100%;
+    margin: 0px;
+}
+.top-content .products-list > li {
+    margin: 0px;
+	width: 100%;
+}
+.top-content .products-list .product-shop {
+    float: left;
+    padding: 0px;
+    width: 100%;
+}
+.top-content .products-list .product-shop * {
+	white-space: normal;
+}
+.countexpire {
+	display: none;
+}
+#countdown .cgvminutes, #countdown .cgvseconds{
+	font-weight: normal;
+}
+#countdown > div {
+	padding: 10px;
+    border-radius: 5px;
+    background: #fdfcf0;
+    display: inline-block;
+    text-align: center;
+}
+#countdown div > span {
+	padding: 10px;
+	border-radius: 5px;
+	background: #e71a0f;
+	display: inline-block;
+	width: 40px;
+	color: #fff;
+}
+.smalltext {
+	color:#999;
+}
+
+/* ============================================ *
+ * Main content
+ * ============================================ */
+.main-content {
+	overflow: hidden;
+}
+.progress {
+	width: 100%;
+}
+.progress > li {
+	width: 100%;
+}
+.main-content .h1 {
+	text-align: center;
+    width: 100%;
+	background: #bcbdc0;    
+	font-size: 16px;
+	line-height: 32px;
+	border-top: 2px solid #d4d3c9;
+    border-bottom: 2px solid #d4d3c9;
+}
+.ticketbox {
+	overflow-x: auto;
+	text-align: center;
+}
+.row {
+    margin: 2px;
+    font-size: 0;
+}
+.seat {
+	display: inline-block;
+    border: 1px solid transparent;
+    width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    font-size: 7pt;
+    margin: 0 1px;
+    padding: 1px 0;
+}
+.seat.active {
+	cursor: pointer;
+}
+.seat.seat-disable {
+    background: #bbb;
+    border: 1px solid #bbb;
+    color: #fff;
+}
+.seat.seat-unavailable {
+    background: #bbb;
+    color: #fff;
+}
+.seat.seat-unavailable:before {
+    content: "X";
+    position: absolute;
+    font-size: 14px;
+}
+.seat-standard {
+    border: 1px solid #01c73c;
+}
+.seat-vipprime,.seat-vip {
+	border: 1px solid #f71708;
+}
+.seat-sw {
+	background: #FF62B0;									
+	color: #fff;
+	border-color: #FF62B0;
+}
+.seat-gold {
+	background: #C0C081;									
+	color: #fff;
+	border-color: #C0C081;
+}
+.seat-couple {
+	background: #3399cc;									
+	color: #fff;
+	border-color: #3399cc;
+}
+.seat-deluxe {
+    background: #840042;
+    border: 1px solid #840042;
+    color: #fff;
+}
+.seat-bed {	
+	background: #D297D2;									
+	color: #fff;
+	border-color: #D297D2;
+}
+.seat-beanbag{
+	background:#7CBB8C;
+	color:#fff;
+	border-color: #7CBB8C;
+}
+.seat-sofa{
+	background:#D8A47C;
+	color:#fff;
+	border-color: #D8A47C;
+}
+.seat-4d {
+	background: #B55642;									
+	color: #fff;
+	border-color: #B55642;
+}
+.seat.checked {
+    background: #b11500;
+	color: #fff;
+	border-color: #b11500;
+}
+.ticketbox-notice {
+	overflow: hidden;
+}
+.ticketbox-notice {
+	overflow: hidden;
+}
+.ticketbox-notice {
+	overflow: hidden;
+	text-align: center;
+}
+.iconlist {
+	display: inline-block;
+    min-width: 25%;
+	vertical-align: top;
+}
+.icon:before {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+	width: 18px;
+    height: 18px;
+	margin: 0 5px 0 0;
+}
+.icon {
+    text-align: left;
+	margin: 5px 0;
+}
+.icon.checked:before {
+    background: #b11500;
+}
+.icon.occupied:before {
+            background: #bbb;
+    }
+.icon.unavailable:before {
+    background: #bbb;
+    content: "X";
+    text-align: center;
+    color: #fff;
+}
+.icon.zone-standard:before {
+    border: 1px solid #01c73c;
+}
+.icon.zone-vipprime:before,.icon.zone-vip:before {
+    border: 1px solid #f71708;
+}
+.icon.zone-sw:before {
+    background: #FF62B0;
+}
+.icon.zone-gold:before {
+	background: #C0C081;
+}
+.icon.zone-couple:before {
+	background: #3399cc;
+}
+.icon.zone-deluxe:before {
+    background: #840042;
+}
+.icon.zone-bed:before {	
+	background: #D297D2;
+}
+.icon.zone-4d:before {	
+	background: #B55642;
+}
+.icon.zone-beanbag:before {
+    background:#7CBB8C;
+}
+.icon.zone-sofa:before {
+    background:#D8A47C;
+}
+.main-content .products-list {
+	margin: 0 20px 20px 20px;
+}
+.main-content .products-list li.item {
+	border : none;
+	margin: 0;
+	padding: 0;
+}
+.main-content .products-list li.item img{
+	border : none;
+}
+.main-content .products-list li.item.first{
+	float: left;
+	width: 49%;
+}
+.main-content .products-list li.item.last{
+	float: right;
+	width: 49%;
+}
+.booking-step .action .button {
+    width: 18px;
+}
+.booking-step .action .qty.button {
+    color: #000;
+	width: 33px;
+}
+.products-list .product-shop .product-primary {
+	font-weight: bold;
+}
+.products-list .product-shop .price-box .price {
+    color: #000;
+	font-weight: bold;
+	font-size: 14px;
+}
+.booking-step .products-list .product-shop .desc.std {
+	white-space: pre-line;
+}
+.booking-step .products-list .product-shop .desc {
+	white-space: normal;
+	width: 100%;
+}
+.except-selected{
+	text-decoration: line-through;
+}
+#calculateprice{
+	font-weight: bold;
+}
+.seat.oddseat{
+	color: #fff;
+	background: #0e41d1;
+	border:none;
+}
+.icon.oddseat:before{
+	color: #fff;
+	background: #0e41d1;
+	border:none;
+}
+.seat.evenseat{
+	color: #fff;
+	background: #d02497;
+	border:none;
+}
+.icon.evenseat:before{
+	color: #fff;
+	background: #d02497;
+	border:none;
+}
+.seat.fullseat{
+	color: #fff;
+	background: #890aff;
+	border:none;
+}
+.icon.fullseat:before{
+	color: #fff;
+	background: #890aff;
+	border:none;
+}
+.special_filter .icon{
+	color:#fff;
+}
+.filter_bg{
+    background: url(https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/bg-cgv/filter_bg.jpg) no-repeat center center;
+	-webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+.seat.checked {
+    background: #b11500 !important;
+    border-color: #b11500 !important;
+}
+.filter_bg .f-fix,.filter_bg .products-list .product-shop .price-box .price{
+	color:#fff;
+}
+/* ============================================ *
+ * Main content responsive
+ * ============================================ */
+@media only screen and (max-width: 479px){
+	.main-content .products-list {
+		margin: 0px;
+	}
+	.main-content .products-list li.item.first, .main-content .products-list li.item.last{
+		clear: both;
+		width: 100%;
+		margin: 5px 0;
+	}
+}
+
+/* ============================================ *
+ * Bottom content
+ * ============================================ */
+.bottom-content {
+	background-color: #000;
+	margin-top: 30px;	
+	font-size: 0;
+}
+.format-bg-top {
+    width: 100%;
+    background: url(https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/bg-cgv/bg-top-seatmap.png) repeat-x top left transparent;
+	height: 8px;
+	overflow: hidden;
+}
+.format-bg-bottom {
+    width: 100%;
+    background: url(https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/bg-cgv/bg-bottom-seatmap.png) repeat-x bottom left transparent;
+    height: 8px;
+	overflow: hidden;
+}
+.minicart-wrapper {
+    font-size: 0;
+    color: #cccccc;
+    width: 750px;
+    display: inline-block;
+    margin: 0 3px;
+}
+.minicart-wrapper ul {
+	width: 100%;
+}
+.minicart-wrapper ul .item.first .product-details {
+	margin: 0px;
+}
+.minicart-wrapper img{
+	width: 74px;
+    height: 108px;
+	display: inline-block;
+}
+.minicart-wrapper .product-details {
+	padding-top: 10px;
+	display: inline-block;
+	vertical-align: top;
+	margin: 0 0 0 10px;
+}
+.minicart-wrapper .item {
+    display: inline-block;
+	width: 32%;
+	margin-left: 1%;
+	font-size: 12px;
+}
+.info-wrapper {
+	color: #cccccc;
+}
+.info-wrapper td {
+	padding: 0 5px;
+	font-weight: bold;	
+	white-space: normal;
+	vertical-align: top;
+}
+.info-wrapper td.label {
+	font-weight: normal;
+}
+.truncated {
+	float: right;
+}
+.truncated a.details{
+	display: block;
+    width: 15px;
+    height: 15px;
+    font-size: 0px;
+    background: url(/skin/frontend/cgv/default/images/bg-cgv/icon-info-combo.png) no-repeat center center;
+    float: right;
+    margin-top: 3px;
+    cursor: pointer;
+    margin-left: 4px;
+}
+.bottom-content .truncated .truncated_full_value .item-options dt, .bottom-content .truncated .truncated_full_value .item-options dd {
+	color: #000;
+}
+.item-options dt:after {
+	content: ' x ';
+}
+.btn-left, .btn-right {
+    float: none;
+    width: 106px;
+    display: inline-block;
+    margin: 0 0 0 3px;
+    height: 108px;
+    vertical-align: top;
+	background: url(https://static-cgv.vncdn.vn/skin/frontend/cgv/default/images/bg-cgv/bg-cgv-button-process.png) no-repeat;
+}
+.btn-left {	
+    background-position: -152px 0;
+}
+.btn-right {
+    background-position: -152px -441px;
+}
+li[name=familypack] .product-shop, .products-list li[name=familypack] .product-shop .price-box .price{
+	color:#fff;
+}
+li[name=familypack] .action .button{
+	background: #fff;
+	color:#000;
+}
+
+/* ============================================ *
+ * Bottom responsive
+ * ============================================ */
+@media only screen and (max-width: 479px){
+	.bottom-content .minicart-wrapper {
+		float: left;
+		width: 98%;
+		margin: 0 1% 120px 1%;
+	}
+	.bottom-content .minicart-wrapper .item {
+		float: left;
+		width: 98%;
+	}
+	.bottom-content .minicart-wrapper .item img {
+		width: 100%;
+		height: auto;
+		border: 1px solid #fff;
+	}
+	.bottom-content .truncated .truncated_full_value .item-options {
+		padding: 0px;
+	}
+	.bottom-content .truncated .truncated_full_value .item-options dt, .bottom-content .truncated .truncated_full_value .item-options dd {
+		color: #cccccc;
+	}
+	.btn-left, .btn-right {
+		position: absolute;
+		bottom: 20px;
+	}
+	.btn-left {
+		left: 5px;
+	}
+	.btn-right {
+		right: 5px;
+	}
+	.truncated a.details{
+		display:none !important;
+	}
+}
+@media only screen and (max-width: 770px) {
+	.bottom-content .minicart-wrapper {
+		float: left;
+		width: 98%;
+		margin: 0 1% 120px 1%;
+	}
+	.btn-left, .btn-right {
+		position: absolute;
+		bottom: 20px;
+	}
+	.btn-left {
+		left: 5px;
+	}
+	.btn-right {
+		right: 5px;
+	}
+}
+@media only screen and (min-width: 771px) and (max-width: 800px) {
+	.bottom-content .minicart-wrapper {
+		float: left;
+		width: 98%;
+		margin: 0 1% 120px 1%;
+	}
+	.btn-left, .btn-right {
+		position: absolute;
+		bottom: 20px;
+	}
+}
+@media only screen and (min-width: 479px) and (max-width: 603px){
+	.bottom-content .minicart-wrapper .item{
+		width: 98%;
+	}
+}
+</style>
+                </div>
+            </div>
+        </div>
+                <div class="footer-cgv-container">
+    <div class="footer">
+		<div class="footer-brand-slide">
+<div class="sect-smuse">
+<ul>
+<li><a class="dx" href="https://www.cgv.vn/default/theaters/special/4dx">4DX</a></li>
+<li><a class="imax" href="https://www.cgv.vn/default/theaters/special/imax">Imax</a></li>
+<li><a class="starium" href="https://www.cgv.vn/default/theaters/special/starium">Starium</a></li>
+<li><a class="gold-class" href="https://www.cgv.vn/default/theaters/special/gold-class">Goldclass</a></li>
+<li><a class="lamour" href="https://www.cgv.vn/default/theaters/special/lamour">L'amour</a></li>
+<li><a class="sweet" href="https://www.cgv.vn/default/theaters/special/sweetbox">Sweetbox</a></li>
+<li><a class="premium-cinema" href="https://www.cgv.vn/default/theaters/special/premium">Premium Cinema</a></li>
+<li><a class="screenx" href="https://www.cgv.vn/default/theaters/special/screenx">Screenx</a></li>
+<li><a class="cine-foret" href="https://www.cgv.vn/default/theaters/special/cine-foret">Cine &amp; Foret</a></li>
+<li><a class="cine-livingroom" href="https://www.cgv.vn/default/theaters/special/cine-living">Cine &amp; Living Room</a></li>
+<li><a class="cine-suite" href="https://www.cgv.vn/default/theaters/special/cine-suite">Cine Suite</a></li>
+</ul>
+</div>
+</div>        <div class="footer-cgv-policy">
+<div class="content-cgv-policy">
+<div class="cgv-vietnam">
+<h3>CGV Việt Nam</h3>
+<ul>
+<li><a href="https://www.cgv.vn/default/about-cgv/">Giới Thiệu</a></li>
+<li><a href="https://www.cgv.vn/default/cgv-online/">Tiện &Iacute;ch Online</a></li>
+<li><a href="https://www.cgv.vn/default/gift/">Thẻ Qu&agrave; Tặng</a></li>
+<li><a href="https://www.cgv.vn/default/careers/">Tuyển Dụng</a></li>
+<li><a href="https://www.cgv.vn/default/contacts/">Li&ecirc;n Hệ Quảng C&aacute;o CGV</a></li>
+<li><a href="https://www.cgv.vn/default/danh-cho-doi-tac/">D&agrave;nh cho đối t&aacute;c</a></li>
+</ul>
+</div>
+<div class="cgv-policy">
+<h3>Điều khoản sử dụng</h3>
+<ul>
+<li><a href="https://www.cgv.vn/default/terms-conditions/">Điều Khoản Chung</a></li>
+<li><a href="https://www.cgv.vn/default/terms-use/">Điều Khoản Giao Dịch</a></li>
+<li><a href="https://www.cgv.vn/default/payment-policy/">Ch&iacute;nh S&aacute;ch Thanh To&aacute;n</a></li>
+<li><a href="https://www.cgv.vn/default/privacy-policy/">Ch&iacute;nh S&aacute;ch Bảo Mật</a></li>
+<li><a href="https://www.cgv.vn/default/cgv-rules/">Những Quy Định Tại Rạp Phim</a></li>
+<li><a href="https://www.cgv.vn/default/faq/">C&acirc;u Hỏi Thường Gặp</a></li>
+</ul>
+</div>
+<div class="cgv-follow-us">
+<h3>Kết nối với ch&uacute;ng t&ocirc;i</h3>
+<ul>
+<li><a class="follow-fb" href="https://www.facebook.com/cgvcinemavietnam" target="_blank"></a></li>
+<li><a class="follow-yt" href="https://www.youtube.com/cgvvietnam" target="_blank"></a></li>
+<li><a class="follow-instagram" href="http://instagram.com/cgvcinemasvietnam" target="_blank"></a></li>
+<li><a class="follow-zalo" href="http://zalo.me/1884424922722396289" target="_blank"></a></li>
+</ul>
+<div class="cgv-permision">
+<h2><a href="http://online.gov.vn/HomePage/CustomWebsiteDisplay.aspx?DocId=30278" target="_blank">cgv</a></h2>
+</div>
+</div>
+<div class="customer-cgv">
+<h3>Chăm s&oacute;c kh&aacute;ch h&agrave;ng</h3>
+<p style="line-height: 22px;">Hotline: 1900 6017<br />Giờ l&agrave;m việc: 8:00 - 22:00 (Tất cả c&aacute;c ng&agrave;y bao gồm cả Lễ Tết)<br />Email hỗ trợ: <a href="mailto:hoidap@cgv.vn">hoidap@cgv.vn</a></p>
+</div>
+</div>
+</div>		<div class="footer-cgv-address">
+<div class="cgv-address-content">
+<div class="logo-footer-cgv">&nbsp;</div>
+<div class="text-cgv-address">
+<h3>C&Ocirc;NG TY TNHH CJ CGV VIỆT NAM</h3>
+<p>Giấy Chứng nhận đăng k&yacute; doanh nghiệp: 0303675393 đăng k&yacute; lần đầu ng&agrave;y 31/7/2008, được cấp bởi Sở Kế hoạch v&agrave; Đầu tư Th&agrave;nh phố Hồ Ch&iacute; Minh</p>
+<p>Địa chỉ:&nbsp;Lầu 2, số 7/28, đường Th&agrave;nh Th&aacute;i, phường Di&ecirc;n Hồng, Th&agrave;nh phố Hồ Ch&iacute; Minh, Việt Nam</p>
+<p>Người đại diện theo ph&aacute;p luật: B&agrave; JEONG JIYOUNG</p>
+<p>Đường d&acirc;y n&oacute;ng (Hotline): 1900 6017</p>
+<p>COPYRIGHT 2017 CJ CGV VIETNAM CO., LTD. ALL RIGHTS RESERVED</p>
+</div>
+</div>
+</div>    </div>
+</div>
+
+<!-- Facebook Pixel Code -->
+                
+
+<div id="wishlist_edit_action_container"></div>
+    </div>
+</div>
+
+</body>
+</html>
+

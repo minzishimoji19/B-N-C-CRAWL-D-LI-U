@@ -1,0 +1,43 @@
+"""Application domain exceptions package."""
+
+from app.exceptions.room_exceptions import (
+    AnchorNotFoundError,
+    AnchorValidationError,
+    InvalidLifecycleTransitionError,
+    InvalidRoomModelRelationshipError,
+    MappingNotFoundError,
+    MappingValidationError,
+    ModelVersionNotFoundError,
+    PublicationConflictError,
+    PublicationNotEligibleError,
+    PublicationNotFoundError,
+    RoomAlreadyExistsError,
+    RoomModelAlreadyExistsError,
+    RoomModelNotFoundError,
+    RoomNotFoundError,
+    RoomPersistenceError,
+    RoomRegistryError,
+    SnapshotRoomContextConflictError,
+    VersionImmutableError,
+)
+
+__all__ = [
+    "AnchorNotFoundError",
+    "AnchorValidationError",
+    "InvalidLifecycleTransitionError",
+    "InvalidRoomModelRelationshipError",
+    "MappingNotFoundError",
+    "MappingValidationError",
+    "ModelVersionNotFoundError",
+    "PublicationConflictError",
+    "PublicationNotEligibleError",
+    "PublicationNotFoundError",
+    "RoomAlreadyExistsError",
+    "RoomModelAlreadyExistsError",
+    "RoomModelNotFoundError",
+    "RoomNotFoundError",
+    "RoomPersistenceError",
+    "RoomRegistryError",
+    "SnapshotRoomContextConflictError",
+    "VersionImmutableError",
+]

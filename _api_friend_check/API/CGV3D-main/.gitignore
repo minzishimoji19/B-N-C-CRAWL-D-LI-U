@@ -1,0 +1,58 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local test outputs and diagnostic artifacts containing live/sensitive data
+seatmap_result.json
+*.log
+*.sqlite
+*.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Additional local environments
+.venv-pw/
+cgv_pw_profile/
+
+# Test and browser artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+playwright-report/
+test-results/
+
+# Local CGV traffic captures and diagnostic data
+cgv_capture/
+cgv_pw_profile/
+
+# Local generated reports and scratch files
+reports/
+scratch/
+
+# Temporary diagnostic scripts
+tmp_*.py
+
+# Playwright artifacts
+playwright-report/
+test-results/

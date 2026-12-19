@@ -1,0 +1,35 @@
+[
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "4DX",
+    "seq_id": "15529752",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529752/dy/20261218",
+    "reason": "waf_rejected",
+    "status": 200
+  },
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "Cinema 1",
+    "seq_id": "15529748",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529748/dy/20261218",
+    "reason": "waf_rejected",
+    "status": 200
+  },
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "Cinema 10",
+    "seq_id": "15529784",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529784/dy/20261218",
+    "reason": "waf_rejected",
+    "status": 200
+  }
+]

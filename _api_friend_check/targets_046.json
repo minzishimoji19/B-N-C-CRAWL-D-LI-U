@@ -1,0 +1,38 @@
+[
+  {
+    "cinema_id": "046",
+    "cinema_name": "CGV Hà Nội Centerpoint",
+    "city": "Hà Nội",
+    "room_name": "Cinema 1",
+    "seq_id": "15435004",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15435004/dy/20261218"
+  },
+  {
+    "cinema_id": "046",
+    "cinema_name": "CGV Hà Nội Centerpoint",
+    "city": "Hà Nội",
+    "room_name": "Cinema 2",
+    "seq_id": "15435010",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15435010/dy/20261218"
+  },
+  {
+    "cinema_id": "046",
+    "cinema_name": "CGV Hà Nội Centerpoint",
+    "city": "Hà Nội",
+    "room_name": "Cinema 3",
+    "seq_id": "15506208",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15506208/dy/20261218"
+  },
+  {
+    "cinema_id": "046",
+    "cinema_name": "CGV Hà Nội Centerpoint",
+    "city": "Hà Nội",
+    "room_name": "Cinema 4",
+    "seq_id": "15435018",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/046/seq/15435018/dy/20261218"
+  }
+]

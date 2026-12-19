@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start WebDatVe3D (API + Vite)",
+      "type": "shell",
+      "command": "npm run dev:all",
+      "isBackground": true,
+      "windows": {
+        "options": {
+          "env": {
+            "PATH": "${env:PATH};C:\\Program Files\\nodejs"
+          }
+        }
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "never",
+        "echo": false,
+        "focus": false,
+        "panel": "dedicated",
+        "showReuseMessage": false,
+        "clear": false
+      },
+      "problemMatcher": [
+        {
+          "owner": "webdatve3d-dev",
+          "pattern": {
+            "regexp": "^$"
+          },
+          "background": {
+            "activeOnStart": true,
+            "beginsPattern": "\\[dev:all\\] Starting",
+            "endsPattern": "127\\.0\\.0\\.1:5173"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "Cinema 5",
+    "seq_id": "15529767",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529767/dy/20261218"
+  },
+  {
+    "cinema_id": "028",
+    "cinema_name": "CGV Vincom Nguyễn Chí Thanh",
+    "city": "Hà Nội",
+    "room_name": "Cinema 4",
+    "seq_id": "15516519",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/028/seq/15516519/dy/20261218"
+  },
+  {
+    "cinema_id": "032",
+    "cinema_name": "CGV Indochina Plaza Hà Nội",
+    "city": "Hà Nội",
+    "room_name": "Cinema 7",
+    "seq_id": "15519022",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/032/seq/15519022/dy/20261218"
+  }
+]

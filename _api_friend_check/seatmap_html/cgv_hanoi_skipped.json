@@ -1,0 +1,145 @@
+[
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "4DX",
+    "seq_id": "15529752",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529752/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "Cinema 3",
+    "seq_id": "15529758",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529758/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "001",
+    "cinema_name": "CGV Vincom Center Bà Triệu",
+    "city": "Hà Nội",
+    "room_name": "Cinema 4",
+    "seq_id": "15529763",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/001/seq/15529763/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "018",
+    "cinema_name": "CGV Hồ Gươm Plaza",
+    "city": "Hà Nội",
+    "room_name": "Cinema 3",
+    "seq_id": "15468146",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/018/seq/15468146/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "018",
+    "cinema_name": "CGV Hồ Gươm Plaza",
+    "city": "Hà Nội",
+    "room_name": "Cinema 4",
+    "seq_id": "15468151",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/018/seq/15468151/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "027",
+    "cinema_name": "CGV Aeon Long Biên",
+    "city": "Hà Nội",
+    "room_name": "Cinema 10",
+    "seq_id": "15495513",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/027/seq/15495513/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "027",
+    "cinema_name": "CGV Aeon Long Biên",
+    "city": "Hà Nội",
+    "room_name": "Cinema 7",
+    "seq_id": "15495499",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/027/seq/15495499/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "027",
+    "cinema_name": "CGV Aeon Long Biên",
+    "city": "Hà Nội",
+    "room_name": "Cinema 9",
+    "seq_id": "15527205",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/027/seq/15527205/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "028",
+    "cinema_name": "CGV Vincom Nguyễn Chí Thanh",
+    "city": "Hà Nội",
+    "room_name": "Cinema 2",
+    "seq_id": "15516481",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/028/seq/15516481/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "048",
+    "cinema_name": "CGV Tràng Tiền Plaza",
+    "city": "Hà Nội",
+    "room_name": "GOLD CLASS",
+    "seq_id": "15511478",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/048/seq/15511478/dy/20261218",
+    "reason": "no_ticketbox_closed_or_expired",
+    "status": 200
+  },
+  {
+    "cinema_id": "054",
+    "cinema_name": "CGV Vincom Royal City",
+    "city": "Hà Nội",
+    "room_name": "Cinema 4",
+    "seq_id": "15513828",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/054/seq/15513828/dy/20261218",
+    "reason": "waf_rejected",
+    "status": 200
+  },
+  {
+    "cinema_id": "054",
+    "cinema_name": "CGV Vincom Royal City",
+    "city": "Hà Nội",
+    "room_name": "Cinema 6",
+    "seq_id": "15538974",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/054/seq/15538974/dy/20261218",
+    "reason": "waf_rejected",
+    "status": 200
+  },
+  {
+    "cinema_id": "054",
+    "cinema_name": "CGV Vincom Royal City",
+    "city": "Hà Nội",
+    "room_name": "Cinema 7",
+    "seq_id": "15550476",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/054/seq/15550476/dy/20261218",
+    "reason": "waf_rejected",
+    "status": 200
+  }
+]

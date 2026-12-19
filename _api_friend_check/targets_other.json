@@ -1,0 +1,1703 @@
+[
+  {
+    "cinema_id": "005",
+    "cinema_name": "CGV Vĩnh Trung Plaza",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 1",
+    "seq_id": "15492626",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/005/seq/15492626/dy/20261218"
+  },
+  {
+    "cinema_id": "005",
+    "cinema_name": "CGV Vĩnh Trung Plaza",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 2",
+    "seq_id": "15439176",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/005/seq/15439176/dy/20261218"
+  },
+  {
+    "cinema_id": "005",
+    "cinema_name": "CGV Vĩnh Trung Plaza",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 3",
+    "seq_id": "15439180",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/005/seq/15439180/dy/20261218"
+  },
+  {
+    "cinema_id": "005",
+    "cinema_name": "CGV Vĩnh Trung Plaza",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 4",
+    "seq_id": "15492630",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/005/seq/15492630/dy/20261218"
+  },
+  {
+    "cinema_id": "005",
+    "cinema_name": "CGV Vĩnh Trung Plaza",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 5",
+    "seq_id": "15546853",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/005/seq/15546853/dy/20261218"
+  },
+  {
+    "cinema_id": "005",
+    "cinema_name": "CGV Vĩnh Trung Plaza",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 6",
+    "seq_id": "15535119",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/005/seq/15535119/dy/20261218"
+  },
+  {
+    "cinema_id": "025",
+    "cinema_name": "CGV Vincom Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 1",
+    "seq_id": "15436741",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/025/seq/15436741/dy/20261218"
+  },
+  {
+    "cinema_id": "025",
+    "cinema_name": "CGV Vincom Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 2",
+    "seq_id": "15535176",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/025/seq/15535176/dy/20261218"
+  },
+  {
+    "cinema_id": "025",
+    "cinema_name": "CGV Vincom Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 3",
+    "seq_id": "15436750",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/025/seq/15436750/dy/20261218"
+  },
+  {
+    "cinema_id": "025",
+    "cinema_name": "CGV Vincom Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 4",
+    "seq_id": "15499416",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/025/seq/15499416/dy/20261218"
+  },
+  {
+    "cinema_id": "025",
+    "cinema_name": "CGV Vincom Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 5",
+    "seq_id": "15436739",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/025/seq/15436739/dy/20261218"
+  },
+  {
+    "cinema_id": "106",
+    "cinema_name": "CGV MM Supercenter Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 1",
+    "seq_id": "15535088",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/106/seq/15535088/dy/20261218"
+  },
+  {
+    "cinema_id": "106",
+    "cinema_name": "CGV MM Supercenter Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 2",
+    "seq_id": "15499676",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/106/seq/15499676/dy/20261218"
+  },
+  {
+    "cinema_id": "106",
+    "cinema_name": "CGV MM Supercenter Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 3",
+    "seq_id": "15499681",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/106/seq/15499681/dy/20261218"
+  },
+  {
+    "cinema_id": "106",
+    "cinema_name": "CGV MM Supercenter Đà Nẵng",
+    "city": "Đà Nẵng",
+    "room_name": "Cinema 4",
+    "seq_id": "15499687",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/106/seq/15499687/dy/20261218"
+  },
+  {
+    "cinema_id": "077",
+    "cinema_name": "CGV Vincom Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 2",
+    "seq_id": "15500903",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/077/seq/15500903/dy/20261218"
+  },
+  {
+    "cinema_id": "077",
+    "cinema_name": "CGV Vincom Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 3",
+    "seq_id": "15500907",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/077/seq/15500907/dy/20261218"
+  },
+  {
+    "cinema_id": "077",
+    "cinema_name": "CGV Vincom Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 4",
+    "seq_id": "15500913",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/077/seq/15500913/dy/20261218"
+  },
+  {
+    "cinema_id": "077",
+    "cinema_name": "CGV Vincom Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 5",
+    "seq_id": "15500917",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/077/seq/15500917/dy/20261218"
+  },
+  {
+    "cinema_id": "077",
+    "cinema_name": "CGV Vincom Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "GOLD CLASS",
+    "seq_id": "15545930",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/077/seq/15545930/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cine Foret",
+    "seq_id": "15490245",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15490245/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cine Suite",
+    "seq_id": "15490235",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15490235/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 2",
+    "seq_id": "15533388",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15533388/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 3",
+    "seq_id": "15536357",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15536357/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 4",
+    "seq_id": "15490230",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15490230/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 6",
+    "seq_id": "15490240",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15490240/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Cinema 7",
+    "seq_id": "15540023",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15540023/dy/20261218"
+  },
+  {
+    "cinema_id": "098",
+    "cinema_name": "CGV Aeon Mall Hải Phòng",
+    "city": "Hải Phòng",
+    "room_name": "Starium",
+    "seq_id": "15490213",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/098/seq/15490213/dy/20261218"
+  },
+  {
+    "cinema_id": "020",
+    "cinema_name": "CGV Vincom Hạ Long",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 1",
+    "seq_id": "15531795",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/020/seq/15531795/dy/20261218"
+  },
+  {
+    "cinema_id": "020",
+    "cinema_name": "CGV Vincom Hạ Long",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 2",
+    "seq_id": "15531749",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/020/seq/15531749/dy/20261218"
+  },
+  {
+    "cinema_id": "020",
+    "cinema_name": "CGV Vincom Hạ Long",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 3",
+    "seq_id": "15531716",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/020/seq/15531716/dy/20261218"
+  },
+  {
+    "cinema_id": "020",
+    "cinema_name": "CGV Vincom Hạ Long",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 4",
+    "seq_id": "15535592",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/020/seq/15535592/dy/20261218"
+  },
+  {
+    "cinema_id": "020",
+    "cinema_name": "CGV Vincom Hạ Long",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 5",
+    "seq_id": "15535594",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/020/seq/15535594/dy/20261218"
+  },
+  {
+    "cinema_id": "091",
+    "cinema_name": "CGV Vincom Móng Cái",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 1",
+    "seq_id": "15541438",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/091/seq/15541438/dy/20261218"
+  },
+  {
+    "cinema_id": "091",
+    "cinema_name": "CGV Vincom Móng Cái",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 2",
+    "seq_id": "15541442",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/091/seq/15541442/dy/20261218"
+  },
+  {
+    "cinema_id": "091",
+    "cinema_name": "CGV Vincom Móng Cái",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 3",
+    "seq_id": "15492676",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/091/seq/15492676/dy/20261218"
+  },
+  {
+    "cinema_id": "095",
+    "cinema_name": "CGV Vincom Cẩm Phả",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 1",
+    "seq_id": "15540822",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/095/seq/15540822/dy/20261218"
+  },
+  {
+    "cinema_id": "095",
+    "cinema_name": "CGV Vincom Cẩm Phả",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 2",
+    "seq_id": "15436094",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/095/seq/15436094/dy/20261218"
+  },
+  {
+    "cinema_id": "095",
+    "cinema_name": "CGV Vincom Cẩm Phả",
+    "city": "Quảng Ninh",
+    "room_name": "Cinema 3",
+    "seq_id": "15533374",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/095/seq/15533374/dy/20261218"
+  },
+  {
+    "cinema_id": "014",
+    "cinema_name": "CGV Lam Sơn Square",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 1",
+    "seq_id": "15496773",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/014/seq/15496773/dy/20261218"
+  },
+  {
+    "cinema_id": "014",
+    "cinema_name": "CGV Lam Sơn Square",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 2",
+    "seq_id": "15496778",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/014/seq/15496778/dy/20261218"
+  },
+  {
+    "cinema_id": "014",
+    "cinema_name": "CGV Lam Sơn Square",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 3",
+    "seq_id": "15496781",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/014/seq/15496781/dy/20261218"
+  },
+  {
+    "cinema_id": "014",
+    "cinema_name": "CGV Lam Sơn Square",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 4",
+    "seq_id": "15496786",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/014/seq/15496786/dy/20261218"
+  },
+  {
+    "cinema_id": "014",
+    "cinema_name": "CGV Lam Sơn Square",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 5",
+    "seq_id": "15496790",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/014/seq/15496790/dy/20261218"
+  },
+  {
+    "cinema_id": "065",
+    "cinema_name": "CGV Lapen Center Vũng Tàu",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 1",
+    "seq_id": "15528685",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/065/seq/15528685/dy/20261218"
+  },
+  {
+    "cinema_id": "065",
+    "cinema_name": "CGV Lapen Center Vũng Tàu",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 2",
+    "seq_id": "15528641",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/065/seq/15528641/dy/20261218"
+  },
+  {
+    "cinema_id": "065",
+    "cinema_name": "CGV Lapen Center Vũng Tàu",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 3",
+    "seq_id": "15528606",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/065/seq/15528606/dy/20261218"
+  },
+  {
+    "cinema_id": "065",
+    "cinema_name": "CGV Lapen Center Vũng Tàu",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 4",
+    "seq_id": "15528611",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/065/seq/15528611/dy/20261218"
+  },
+  {
+    "cinema_id": "065",
+    "cinema_name": "CGV Lapen Center Vũng Tàu",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 5",
+    "seq_id": "15526919",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/065/seq/15526919/dy/20261218"
+  },
+  {
+    "cinema_id": "065",
+    "cinema_name": "CGV Lapen Center Vũng Tàu",
+    "city": "Bà Rịa-Vũng Tàu",
+    "room_name": "Cinema 6",
+    "seq_id": "15526923",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/065/seq/15526923/dy/20261218"
+  },
+  {
+    "cinema_id": "013",
+    "cinema_name": "CGV Sense City",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 1",
+    "seq_id": "15488000",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/013/seq/15488000/dy/20261218"
+  },
+  {
+    "cinema_id": "013",
+    "cinema_name": "CGV Sense City",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 2",
+    "seq_id": "15488005",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/013/seq/15488005/dy/20261218"
+  },
+  {
+    "cinema_id": "013",
+    "cinema_name": "CGV Sense City",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 3",
+    "seq_id": "15488011",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/013/seq/15488011/dy/20261218"
+  },
+  {
+    "cinema_id": "013",
+    "cinema_name": "CGV Sense City",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 4",
+    "seq_id": "15488015",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/013/seq/15488015/dy/20261218"
+  },
+  {
+    "cinema_id": "013",
+    "cinema_name": "CGV Sense City",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 5",
+    "seq_id": "15488020",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/013/seq/15488020/dy/20261218"
+  },
+  {
+    "cinema_id": "013",
+    "cinema_name": "CGV Sense City",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 6",
+    "seq_id": "15545298",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/013/seq/15545298/dy/20261218"
+  },
+  {
+    "cinema_id": "029",
+    "cinema_name": "CGV Vincom Hùng Vương",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 1",
+    "seq_id": "15528130",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/029/seq/15528130/dy/20261218"
+  },
+  {
+    "cinema_id": "029",
+    "cinema_name": "CGV Vincom Hùng Vương",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 2",
+    "seq_id": "15500021",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/029/seq/15500021/dy/20261218"
+  },
+  {
+    "cinema_id": "029",
+    "cinema_name": "CGV Vincom Hùng Vương",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 3",
+    "seq_id": "15500117",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/029/seq/15500117/dy/20261218"
+  },
+  {
+    "cinema_id": "029",
+    "cinema_name": "CGV Vincom Hùng Vương",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 4",
+    "seq_id": "15500112",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/029/seq/15500112/dy/20261218"
+  },
+  {
+    "cinema_id": "036",
+    "cinema_name": "CGV Vincom Xuân Khánh",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 1",
+    "seq_id": "15502228",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/036/seq/15502228/dy/20261218"
+  },
+  {
+    "cinema_id": "036",
+    "cinema_name": "CGV Vincom Xuân Khánh",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 2",
+    "seq_id": "15502234",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/036/seq/15502234/dy/20261218"
+  },
+  {
+    "cinema_id": "036",
+    "cinema_name": "CGV Vincom Xuân Khánh",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 3",
+    "seq_id": "15502232",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/036/seq/15502232/dy/20261218"
+  },
+  {
+    "cinema_id": "036",
+    "cinema_name": "CGV Vincom Xuân Khánh",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 5",
+    "seq_id": "15502248",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/036/seq/15502248/dy/20261218"
+  },
+  {
+    "cinema_id": "036",
+    "cinema_name": "CGV Vincom Xuân Khánh",
+    "city": "Cần Thơ",
+    "room_name": "Cinema 6",
+    "seq_id": "15502239",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/036/seq/15502239/dy/20261218"
+  },
+  {
+    "cinema_id": "036",
+    "cinema_name": "CGV Vincom Xuân Khánh",
+    "city": "Cần Thơ",
+    "room_name": "GOLD CLASS",
+    "seq_id": "15502243",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/036/seq/15502243/dy/20261218"
+  },
+  {
+    "cinema_id": "026",
+    "cinema_name": "CGV Buôn Mê Thuột",
+    "city": "Đắk Lắk",
+    "room_name": "Cinema 1",
+    "seq_id": "15500545",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/026/seq/15500545/dy/20261218"
+  },
+  {
+    "cinema_id": "026",
+    "cinema_name": "CGV Buôn Mê Thuột",
+    "city": "Đắk Lắk",
+    "room_name": "Cinema 2",
+    "seq_id": "15500550",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/026/seq/15500550/dy/20261218"
+  },
+  {
+    "cinema_id": "026",
+    "cinema_name": "CGV Buôn Mê Thuột",
+    "city": "Đắk Lắk",
+    "room_name": "Cinema 3",
+    "seq_id": "15500556",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/026/seq/15500556/dy/20261218"
+  },
+  {
+    "cinema_id": "026",
+    "cinema_name": "CGV Buôn Mê Thuột",
+    "city": "Đắk Lắk",
+    "room_name": "Cinema 4",
+    "seq_id": "15500560",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/026/seq/15500560/dy/20261218"
+  },
+  {
+    "cinema_id": "026",
+    "cinema_name": "CGV Buôn Mê Thuột",
+    "city": "Đắk Lắk",
+    "room_name": "Cinema 5",
+    "seq_id": "15535164",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/026/seq/15535164/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 1",
+    "seq_id": "15498017",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15498017/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 2",
+    "seq_id": "15529405",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15529405/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 3",
+    "seq_id": "15541495",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15541495/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 4",
+    "seq_id": "15498030",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15498030/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 5",
+    "seq_id": "15498034",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15498034/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 6",
+    "seq_id": "15498040",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15498040/dy/20261218"
+  },
+  {
+    "cinema_id": "016",
+    "cinema_name": "CGV Bình Dương Square",
+    "city": "Bình Dương",
+    "room_name": "Cinema 7",
+    "seq_id": "15545141",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/016/seq/15545141/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 1",
+    "seq_id": "15497396",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15497396/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 2",
+    "seq_id": "15497402",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15497402/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 3",
+    "seq_id": "15540228",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15540228/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 4",
+    "seq_id": "15497412",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15497412/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 5",
+    "seq_id": "15540230",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15540230/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 6",
+    "seq_id": "15527425",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15527425/dy/20261218"
+  },
+  {
+    "cinema_id": "017",
+    "cinema_name": "CGV Aeon Canary",
+    "city": "Bình Dương",
+    "room_name": "Cinema 7",
+    "seq_id": "15527428",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/017/seq/15527428/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 1",
+    "seq_id": "15553983",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15553983/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 2",
+    "seq_id": "15501375",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15501375/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 3",
+    "seq_id": "15501542",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15501542/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 4",
+    "seq_id": "15501547",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15501547/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 5",
+    "seq_id": "15501553",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15501553/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 6",
+    "seq_id": "15501558",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15501558/dy/20261218"
+  },
+  {
+    "cinema_id": "003",
+    "cinema_name": "CGV Coopmart Biên Hòa",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 7",
+    "seq_id": "15545098",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/003/seq/15545098/dy/20261218"
+  },
+  {
+    "cinema_id": "019",
+    "cinema_name": "CGV Big C Đồng Nai",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 1",
+    "seq_id": "15528661",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/019/seq/15528661/dy/20261218"
+  },
+  {
+    "cinema_id": "019",
+    "cinema_name": "CGV Big C Đồng Nai",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 2",
+    "seq_id": "15545008",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/019/seq/15545008/dy/20261218"
+  },
+  {
+    "cinema_id": "019",
+    "cinema_name": "CGV Big C Đồng Nai",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 3",
+    "seq_id": "15497637",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/019/seq/15497637/dy/20261218"
+  },
+  {
+    "cinema_id": "019",
+    "cinema_name": "CGV Big C Đồng Nai",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 4",
+    "seq_id": "15497641",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/019/seq/15497641/dy/20261218"
+  },
+  {
+    "cinema_id": "019",
+    "cinema_name": "CGV Big C Đồng Nai",
+    "city": "Đồng Nai",
+    "room_name": "Cinema 5",
+    "seq_id": "15497647",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/019/seq/15497647/dy/20261218"
+  },
+  {
+    "cinema_id": "015",
+    "cinema_name": "CGV Kim Cúc Plaza",
+    "city": "Bình Định",
+    "room_name": "Cinema 1",
+    "seq_id": "15519295",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/015/seq/15519295/dy/20261218"
+  },
+  {
+    "cinema_id": "015",
+    "cinema_name": "CGV Kim Cúc Plaza",
+    "city": "Bình Định",
+    "room_name": "Cinema 2",
+    "seq_id": "15519301",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/015/seq/15519301/dy/20261218"
+  },
+  {
+    "cinema_id": "015",
+    "cinema_name": "CGV Kim Cúc Plaza",
+    "city": "Bình Định",
+    "room_name": "Cinema 3",
+    "seq_id": "15519306",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/015/seq/15519306/dy/20261218"
+  },
+  {
+    "cinema_id": "044",
+    "cinema_name": "CGV Vincom Yên Bái",
+    "city": "Yên Bái",
+    "room_name": "Cinema 1",
+    "seq_id": "15549158",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/044/seq/15549158/dy/20261218"
+  },
+  {
+    "cinema_id": "044",
+    "cinema_name": "CGV Vincom Yên Bái",
+    "city": "Yên Bái",
+    "room_name": "Cinema 2",
+    "seq_id": "15549156",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/044/seq/15549156/dy/20261218"
+  },
+  {
+    "cinema_id": "044",
+    "cinema_name": "CGV Vincom Yên Bái",
+    "city": "Yên Bái",
+    "room_name": "Cinema 3",
+    "seq_id": "15515930",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/044/seq/15515930/dy/20261218"
+  },
+  {
+    "cinema_id": "039",
+    "cinema_name": "CGV Vincom Trà Vinh",
+    "city": "Trà Vinh",
+    "room_name": "Cinema 1",
+    "seq_id": "15500582",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/039/seq/15500582/dy/20261218"
+  },
+  {
+    "cinema_id": "039",
+    "cinema_name": "CGV Vincom Trà Vinh",
+    "city": "Trà Vinh",
+    "room_name": "Cinema 2",
+    "seq_id": "15536010",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/039/seq/15536010/dy/20261218"
+  },
+  {
+    "cinema_id": "039",
+    "cinema_name": "CGV Vincom Trà Vinh",
+    "city": "Trà Vinh",
+    "room_name": "Cinema 3",
+    "seq_id": "15500588",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/039/seq/15500588/dy/20261218"
+  },
+  {
+    "cinema_id": "043",
+    "cinema_name": "CGV Vincom Vĩnh Long",
+    "city": "Vĩnh Long",
+    "room_name": "Cinema 1",
+    "seq_id": "15497663",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/043/seq/15497663/dy/20261218"
+  },
+  {
+    "cinema_id": "043",
+    "cinema_name": "CGV Vincom Vĩnh Long",
+    "city": "Vĩnh Long",
+    "room_name": "Cinema 2",
+    "seq_id": "15541327",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/043/seq/15541327/dy/20261218"
+  },
+  {
+    "cinema_id": "043",
+    "cinema_name": "CGV Vincom Vĩnh Long",
+    "city": "Vĩnh Long",
+    "room_name": "Cinema 3",
+    "seq_id": "15497673",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/043/seq/15497673/dy/20261218"
+  },
+  {
+    "cinema_id": "042",
+    "cinema_name": "CGV Vincom Rạch Giá",
+    "city": "Kiên Giang",
+    "room_name": "CINEMA 01",
+    "seq_id": "15488084",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/042/seq/15488084/dy/20261218"
+  },
+  {
+    "cinema_id": "042",
+    "cinema_name": "CGV Vincom Rạch Giá",
+    "city": "Kiên Giang",
+    "room_name": "CINEMA 02",
+    "seq_id": "15541579",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/042/seq/15541579/dy/20261218"
+  },
+  {
+    "cinema_id": "042",
+    "cinema_name": "CGV Vincom Rạch Giá",
+    "city": "Kiên Giang",
+    "room_name": "CINEMA 03",
+    "seq_id": "15486947",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/042/seq/15486947/dy/20261218"
+  },
+  {
+    "cinema_id": "042",
+    "cinema_name": "CGV Vincom Rạch Giá",
+    "city": "Kiên Giang",
+    "room_name": "CINEMA 04",
+    "seq_id": "15486914",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/042/seq/15486914/dy/20261218"
+  },
+  {
+    "cinema_id": "042",
+    "cinema_name": "CGV Vincom Rạch Giá",
+    "city": "Kiên Giang",
+    "room_name": "CINEMA 05",
+    "seq_id": "15486919",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/042/seq/15486919/dy/20261218"
+  },
+  {
+    "cinema_id": "042",
+    "cinema_name": "CGV Vincom Rạch Giá",
+    "city": "Kiên Giang",
+    "room_name": "CINEMA 06",
+    "seq_id": "15528637",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/042/seq/15528637/dy/20261218"
+  },
+  {
+    "cinema_id": "045",
+    "cinema_name": "CGV Vincom Vi Thanh",
+    "city": "Hậu Giang",
+    "room_name": "Cinema 1",
+    "seq_id": "15486871",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/045/seq/15486871/dy/20261218"
+  },
+  {
+    "cinema_id": "045",
+    "cinema_name": "CGV Vincom Vi Thanh",
+    "city": "Hậu Giang",
+    "room_name": "Cinema 2",
+    "seq_id": "15486837",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/045/seq/15486837/dy/20261218"
+  },
+  {
+    "cinema_id": "045",
+    "cinema_name": "CGV Vincom Vi Thanh",
+    "city": "Hậu Giang",
+    "room_name": "Cinema 3",
+    "seq_id": "15438433",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/045/seq/15438433/dy/20261218"
+  },
+  {
+    "cinema_id": "047",
+    "cinema_name": "CGV Vincom Ha Tinh",
+    "city": "Hà Tĩnh",
+    "room_name": "Cinema 1",
+    "seq_id": "15499970",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/047/seq/15499970/dy/20261218"
+  },
+  {
+    "cinema_id": "047",
+    "cinema_name": "CGV Vincom Ha Tinh",
+    "city": "Hà Tĩnh",
+    "room_name": "Cinema 2",
+    "seq_id": "15554167",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/047/seq/15554167/dy/20261218"
+  },
+  {
+    "cinema_id": "047",
+    "cinema_name": "CGV Vincom Ha Tinh",
+    "city": "Hà Tĩnh",
+    "room_name": "Cinema 3",
+    "seq_id": "15499981",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/047/seq/15499981/dy/20261218"
+  },
+  {
+    "cinema_id": "047",
+    "cinema_name": "CGV Vincom Ha Tinh",
+    "city": "Hà Tĩnh",
+    "room_name": "Cinema 4",
+    "seq_id": "15499978",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/047/seq/15499978/dy/20261218"
+  },
+  {
+    "cinema_id": "051",
+    "cinema_name": "CGV Vincom Phú Yên",
+    "city": "Phú Yên",
+    "room_name": "CINEMA 1",
+    "seq_id": "15492350",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/051/seq/15492350/dy/20261218"
+  },
+  {
+    "cinema_id": "051",
+    "cinema_name": "CGV Vincom Phú Yên",
+    "city": "Phú Yên",
+    "room_name": "CINEMA 2",
+    "seq_id": "15492354",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/051/seq/15492354/dy/20261218"
+  },
+  {
+    "cinema_id": "051",
+    "cinema_name": "CGV Vincom Phú Yên",
+    "city": "Phú Yên",
+    "room_name": "CINEMA 3",
+    "seq_id": "15519247",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/051/seq/15519247/dy/20261218"
+  },
+  {
+    "cinema_id": "072",
+    "cinema_name": "CGV Big C Nha Trang",
+    "city": "Khánh Hòa",
+    "room_name": "Cinema 1",
+    "seq_id": "15508470",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/072/seq/15508470/dy/20261218"
+  },
+  {
+    "cinema_id": "072",
+    "cinema_name": "CGV Big C Nha Trang",
+    "city": "Khánh Hòa",
+    "room_name": "Cinema 2",
+    "seq_id": "15549435",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/072/seq/15549435/dy/20261218"
+  },
+  {
+    "cinema_id": "072",
+    "cinema_name": "CGV Big C Nha Trang",
+    "city": "Khánh Hòa",
+    "room_name": "Cinema 3",
+    "seq_id": "15468350",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/072/seq/15468350/dy/20261218"
+  },
+  {
+    "cinema_id": "072",
+    "cinema_name": "CGV Big C Nha Trang",
+    "city": "Khánh Hòa",
+    "room_name": "Cinema 4",
+    "seq_id": "15549436",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/072/seq/15549436/dy/20261218"
+  },
+  {
+    "cinema_id": "061",
+    "cinema_name": "CGV Vincom Thái Nguyên",
+    "city": "Thái Nguyên",
+    "room_name": "Cinema 1",
+    "seq_id": "15493564",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/061/seq/15493564/dy/20261218"
+  },
+  {
+    "cinema_id": "061",
+    "cinema_name": "CGV Vincom Thái Nguyên",
+    "city": "Thái Nguyên",
+    "room_name": "Cinema 2",
+    "seq_id": "15493571",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/061/seq/15493571/dy/20261218"
+  },
+  {
+    "cinema_id": "061",
+    "cinema_name": "CGV Vincom Thái Nguyên",
+    "city": "Thái Nguyên",
+    "room_name": "Cinema 3",
+    "seq_id": "15493577",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/061/seq/15493577/dy/20261218"
+  },
+  {
+    "cinema_id": "061",
+    "cinema_name": "CGV Vincom Thái Nguyên",
+    "city": "Thái Nguyên",
+    "room_name": "Cinema 4",
+    "seq_id": "15541503",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/061/seq/15541503/dy/20261218"
+  },
+  {
+    "cinema_id": "062",
+    "cinema_name": "CGV Vincom Sơn La",
+    "city": "Sơn La",
+    "room_name": "Cinema 1",
+    "seq_id": "15490609",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/062/seq/15490609/dy/20261218"
+  },
+  {
+    "cinema_id": "062",
+    "cinema_name": "CGV Vincom Sơn La",
+    "city": "Sơn La",
+    "room_name": "Cinema 2",
+    "seq_id": "15490607",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/062/seq/15490607/dy/20261218"
+  },
+  {
+    "cinema_id": "062",
+    "cinema_name": "CGV Vincom Sơn La",
+    "city": "Sơn La",
+    "room_name": "Cinema 3",
+    "seq_id": "15541356",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/062/seq/15541356/dy/20261218"
+  },
+  {
+    "cinema_id": "068",
+    "cinema_name": "CGV Vincom Tây Ninh",
+    "city": "Tây Ninh",
+    "room_name": "Cinema 1",
+    "seq_id": "15514800",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/068/seq/15514800/dy/20261218"
+  },
+  {
+    "cinema_id": "068",
+    "cinema_name": "CGV Vincom Tây Ninh",
+    "city": "Tây Ninh",
+    "room_name": "Cinema 2",
+    "seq_id": "15551433",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/068/seq/15551433/dy/20261218"
+  },
+  {
+    "cinema_id": "068",
+    "cinema_name": "CGV Vincom Tây Ninh",
+    "city": "Tây Ninh",
+    "room_name": "Cinema 3",
+    "seq_id": "15551447",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/068/seq/15551447/dy/20261218"
+  },
+  {
+    "cinema_id": "067",
+    "cinema_name": "CGV Vincom Lạng Sơn",
+    "city": "Lạng Sơn",
+    "room_name": "Cinema 1",
+    "seq_id": "15536888",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/067/seq/15536888/dy/20261218"
+  },
+  {
+    "cinema_id": "067",
+    "cinema_name": "CGV Vincom Lạng Sơn",
+    "city": "Lạng Sơn",
+    "room_name": "Cinema 2",
+    "seq_id": "15502020",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/067/seq/15502020/dy/20261218"
+  },
+  {
+    "cinema_id": "067",
+    "cinema_name": "CGV Vincom Lạng Sơn",
+    "city": "Lạng Sơn",
+    "room_name": "Cinema 3",
+    "seq_id": "15502019",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/067/seq/15502019/dy/20261218"
+  },
+  {
+    "cinema_id": "074",
+    "cinema_name": "CGV GO! Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 1",
+    "seq_id": "15552429",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/074/seq/15552429/dy/20261218"
+  },
+  {
+    "cinema_id": "074",
+    "cinema_name": "CGV GO! Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 2",
+    "seq_id": "15533468",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/074/seq/15533468/dy/20261218"
+  },
+  {
+    "cinema_id": "074",
+    "cinema_name": "CGV GO! Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 3",
+    "seq_id": "15505157",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/074/seq/15505157/dy/20261218"
+  },
+  {
+    "cinema_id": "074",
+    "cinema_name": "CGV GO! Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 4",
+    "seq_id": "15505161",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/074/seq/15505161/dy/20261218"
+  },
+  {
+    "cinema_id": "074",
+    "cinema_name": "CGV GO! Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 5",
+    "seq_id": "15505168",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/074/seq/15505168/dy/20261218"
+  },
+  {
+    "cinema_id": "100",
+    "cinema_name": "CGV Vincom Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 1",
+    "seq_id": "15533291",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/100/seq/15533291/dy/20261218"
+  },
+  {
+    "cinema_id": "100",
+    "cinema_name": "CGV Vincom Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 2",
+    "seq_id": "15531603",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/100/seq/15531603/dy/20261218"
+  },
+  {
+    "cinema_id": "100",
+    "cinema_name": "CGV Vincom Mỹ Tho",
+    "city": "Tiền Giang",
+    "room_name": "Cinema 3",
+    "seq_id": "15540007",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/100/seq/15540007/dy/20261218"
+  },
+  {
+    "cinema_id": "078",
+    "cinema_name": "CGV Happyland Việt Trì",
+    "city": "Phú Thọ",
+    "room_name": "Cinema 1",
+    "seq_id": "15493852",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/078/seq/15493852/dy/20261218"
+  },
+  {
+    "cinema_id": "078",
+    "cinema_name": "CGV Happyland Việt Trì",
+    "city": "Phú Thọ",
+    "room_name": "Cinema 2",
+    "seq_id": "15493856",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/078/seq/15493856/dy/20261218"
+  },
+  {
+    "cinema_id": "078",
+    "cinema_name": "CGV Happyland Việt Trì",
+    "city": "Phú Thọ",
+    "room_name": "Cinema 3",
+    "seq_id": "15493861",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/078/seq/15493861/dy/20261218"
+  },
+  {
+    "cinema_id": "078",
+    "cinema_name": "CGV Happyland Việt Trì",
+    "city": "Phú Thọ",
+    "room_name": "Cinema 4",
+    "seq_id": "15493866",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/078/seq/15493866/dy/20261218"
+  },
+  {
+    "cinema_id": "078",
+    "cinema_name": "CGV Happyland Việt Trì",
+    "city": "Phú Thọ",
+    "room_name": "Cinema 5",
+    "seq_id": "15550070",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/078/seq/15550070/dy/20261218"
+  },
+  {
+    "cinema_id": "081",
+    "cinema_name": "CGV Vincom Quảng Ngãi",
+    "city": "Quảng Ngãi",
+    "room_name": "Cinema 1",
+    "seq_id": "15508170",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/081/seq/15508170/dy/20261218"
+  },
+  {
+    "cinema_id": "081",
+    "cinema_name": "CGV Vincom Quảng Ngãi",
+    "city": "Quảng Ngãi",
+    "room_name": "Cinema 2",
+    "seq_id": "15502322",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/081/seq/15502322/dy/20261218"
+  },
+  {
+    "cinema_id": "081",
+    "cinema_name": "CGV Vincom Quảng Ngãi",
+    "city": "Quảng Ngãi",
+    "room_name": "Cinema 3",
+    "seq_id": "15502388",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/081/seq/15502388/dy/20261218"
+  },
+  {
+    "cinema_id": "086",
+    "cinema_name": "CGV Vinh Centre",
+    "city": "Nghệ An",
+    "room_name": "Cinema 1",
+    "seq_id": "15535102",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/086/seq/15535102/dy/20261218"
+  },
+  {
+    "cinema_id": "086",
+    "cinema_name": "CGV Vinh Centre",
+    "city": "Nghệ An",
+    "room_name": "Cinema 2",
+    "seq_id": "15499784",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/086/seq/15499784/dy/20261218"
+  },
+  {
+    "cinema_id": "086",
+    "cinema_name": "CGV Vinh Centre",
+    "city": "Nghệ An",
+    "room_name": "Cinema 3",
+    "seq_id": "15499788",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/086/seq/15499788/dy/20261218"
+  },
+  {
+    "cinema_id": "086",
+    "cinema_name": "CGV Vinh Centre",
+    "city": "Nghệ An",
+    "room_name": "Cinema 4",
+    "seq_id": "15499793",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/086/seq/15499793/dy/20261218"
+  },
+  {
+    "cinema_id": "086",
+    "cinema_name": "CGV Vinh Centre",
+    "city": "Nghệ An",
+    "room_name": "Cinema 5",
+    "seq_id": "15499799",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/086/seq/15499799/dy/20261218"
+  },
+  {
+    "cinema_id": "092",
+    "cinema_name": "CGV Vincom Cao Lãnh",
+    "city": "Đồng Tháp",
+    "room_name": "Cinema 1",
+    "seq_id": "15528432",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/092/seq/15528432/dy/20261218"
+  },
+  {
+    "cinema_id": "092",
+    "cinema_name": "CGV Vincom Cao Lãnh",
+    "city": "Đồng Tháp",
+    "room_name": "Cinema 2",
+    "seq_id": "15528429",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/092/seq/15528429/dy/20261218"
+  },
+  {
+    "cinema_id": "092",
+    "cinema_name": "CGV Vincom Cao Lãnh",
+    "city": "Đồng Tháp",
+    "room_name": "Cinema 3",
+    "seq_id": "15488727",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/092/seq/15488727/dy/20261218"
+  },
+  {
+    "cinema_id": "092",
+    "cinema_name": "CGV Vincom Cao Lãnh",
+    "city": "Đồng Tháp",
+    "room_name": "Cinema 4",
+    "seq_id": "15488733",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/092/seq/15488733/dy/20261218"
+  },
+  {
+    "cinema_id": "093",
+    "cinema_name": "CGV Ecopark Hưng Yên",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 1",
+    "seq_id": "15530242",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/093/seq/15530242/dy/20261218"
+  },
+  {
+    "cinema_id": "093",
+    "cinema_name": "CGV Ecopark Hưng Yên",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 2",
+    "seq_id": "15527250",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/093/seq/15527250/dy/20261218"
+  },
+  {
+    "cinema_id": "093",
+    "cinema_name": "CGV Ecopark Hưng Yên",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 3",
+    "seq_id": "15535718",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/093/seq/15535718/dy/20261218"
+  },
+  {
+    "cinema_id": "093",
+    "cinema_name": "CGV Ecopark Hưng Yên",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 4",
+    "seq_id": "15530289",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/093/seq/15530289/dy/20261218"
+  },
+  {
+    "cinema_id": "104",
+    "cinema_name": "CGV Vincom Mega Mall Ocean City",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 1",
+    "seq_id": "15544256",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/104/seq/15544256/dy/20261218"
+  },
+  {
+    "cinema_id": "104",
+    "cinema_name": "CGV Vincom Mega Mall Ocean City",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 2",
+    "seq_id": "15544264",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/104/seq/15544264/dy/20261218"
+  },
+  {
+    "cinema_id": "104",
+    "cinema_name": "CGV Vincom Mega Mall Ocean City",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 3",
+    "seq_id": "15526954",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/104/seq/15526954/dy/20261218"
+  },
+  {
+    "cinema_id": "104",
+    "cinema_name": "CGV Vincom Mega Mall Ocean City",
+    "city": "Hưng Yên",
+    "room_name": "Cinema 4",
+    "seq_id": "15547174",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/104/seq/15547174/dy/20261218"
+  },
+  {
+    "cinema_id": "096",
+    "cinema_name": "CGV Vincom Kon Tum",
+    "city": "Kon Tum",
+    "room_name": "Cinema 1",
+    "seq_id": "15521736",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/096/seq/15521736/dy/20261218"
+  },
+  {
+    "cinema_id": "096",
+    "cinema_name": "CGV Vincom Kon Tum",
+    "city": "Kon Tum",
+    "room_name": "Cinema 2",
+    "seq_id": "15485486",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/096/seq/15485486/dy/20261218"
+  },
+  {
+    "cinema_id": "096",
+    "cinema_name": "CGV Vincom Kon Tum",
+    "city": "Kon Tum",
+    "room_name": "Cinema 3",
+    "seq_id": "15521735",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/096/seq/15521735/dy/20261218"
+  },
+  {
+    "cinema_id": "097",
+    "cinema_name": "CGV Vincom Sóc Trăng",
+    "city": "Sóc Trăng",
+    "room_name": "Cinema 1",
+    "seq_id": "15541243",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/097/seq/15541243/dy/20261218"
+  },
+  {
+    "cinema_id": "097",
+    "cinema_name": "CGV Vincom Sóc Trăng",
+    "city": "Sóc Trăng",
+    "room_name": "Cinema 2",
+    "seq_id": "15495252",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/097/seq/15495252/dy/20261218"
+  },
+  {
+    "cinema_id": "097",
+    "cinema_name": "CGV Vincom Sóc Trăng",
+    "city": "Sóc Trăng",
+    "room_name": "Cinema 3",
+    "seq_id": "15495275",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/097/seq/15495275/dy/20261218"
+  },
+  {
+    "cinema_id": "102",
+    "cinema_name": "CGV Vincom Bạc Liêu",
+    "city": "Bạc Liêu",
+    "room_name": "Cinema 1",
+    "seq_id": "15531544",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/102/seq/15531544/dy/20261218"
+  },
+  {
+    "cinema_id": "102",
+    "cinema_name": "CGV Vincom Bạc Liêu",
+    "city": "Bạc Liêu",
+    "room_name": "Cinema 2",
+    "seq_id": "15534019",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/102/seq/15534019/dy/20261218"
+  },
+  {
+    "cinema_id": "102",
+    "cinema_name": "CGV Vincom Bạc Liêu",
+    "city": "Bạc Liêu",
+    "room_name": "Cinema 3",
+    "seq_id": "15527021",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/102/seq/15527021/dy/20261218"
+  },
+  {
+    "cinema_id": "107",
+    "cinema_name": "CGV AEON MALL Thanh Hóa",
+    "city": "Thanh Hóa",
+    "room_name": "Cine Foret",
+    "seq_id": "15531892",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/107/seq/15531892/dy/20261218"
+  },
+  {
+    "cinema_id": "107",
+    "cinema_name": "CGV AEON MALL Thanh Hóa",
+    "city": "Thanh Hóa",
+    "room_name": "Cinema 2",
+    "seq_id": "15539521",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/107/seq/15539521/dy/20261218"
+  },
+  {
+    "cinema_id": "107",
+    "cinema_name": "CGV AEON MALL Thanh Hóa",
+    "city": "Thanh Hóa",
+    "room_name": "Cinema 3",
+    "seq_id": "15531899",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/107/seq/15531899/dy/20261218"
+  },
+  {
+    "cinema_id": "107",
+    "cinema_name": "CGV AEON MALL Thanh Hóa",
+    "city": "Thanh Hóa",
+    "room_name": "Cinema 4",
+    "seq_id": "15531903",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/107/seq/15531903/dy/20261218"
+  },
+  {
+    "cinema_id": "107",
+    "cinema_name": "CGV AEON MALL Thanh Hóa",
+    "city": "Thanh Hóa",
+    "room_name": "Cinema 5",
+    "seq_id": "15539525",
+    "date_yyyymmdd": "20261218",
+    "url": "https://www.cgv.vn/default/cinemas/booking/tickets/site/107/seq/15539525/dy/20261218"
+  }
+]

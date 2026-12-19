@@ -1,0 +1,7 @@
+2026/12/18-17:26:41.205 554c Reusing MANIFEST C:\Users\ktea2\OneDrive\Documents\CGV\WebDatVe3D\_api_friend_check\pw_cgv_profile\Default\IndexedDB\https_www.cgv.vn_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/18-17:26:41.206 554c Recovering log #3
+2026/12/18-17:26:41.209 554c Reusing old log C:\Users\ktea2\OneDrive\Documents\CGV\WebDatVe3D\_api_friend_check\pw_cgv_profile\Default\IndexedDB\https_www.cgv.vn_0.indexeddb.leveldb/000003.log 
+2026/12/18-17:34:41.969 554c Level-0 table #5: started
+2026/12/18-17:34:41.972 554c Level-0 table #5: 37517 bytes OK
+2026/12/18-17:34:41.976 554c Delete type=0 #3
+2026/12/18-17:34:41.978 554c Manual compaction at level-0 from (begin) .. (end); will stop at (end)
