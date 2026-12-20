@@ -379,6 +379,7 @@ export default function App() {
       cinemaId: showtimeObj?.cinemaId || activeCinema?.id,
       cinemaName: showtimeObj?.cinemaName || activeCinema?.name,
       roomName: showtimeObj?.roomName,
+      showDate: selectedDate,
     });
     goToStep(4);
   };

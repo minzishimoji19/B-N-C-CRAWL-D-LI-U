@@ -1,0 +1,56 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>CGV-WB Seat Crawler</title>
+<style>
+  body { width: 360px; margin: 12px; font: 13px system-ui, sans-serif; color: #222; }
+  button { margin: 4px 4px 8px 0; padding: 7px 10px; }
+  #status { white-space: pre-wrap; line-height: 1.35; }
+  #success-list { max-height: 220px; overflow: auto; margin-top: 8px; font-size: 12px; }
+  .success-item { padding: 3px 0; border-bottom: 1px solid #eee; }
+  .success-item small { color: #666; }
+  .tabs { display: flex; gap: 4px; margin: 8px 0; }
+  .tab-button.active { background: #111827; color: white; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  textarea, input[type="text"] { box-sizing: border-box; width: 100%; margin: 4px 0 8px; padding: 6px; }
+  textarea { min-height: 80px; font-family: Consolas, monospace; }
+  pre { max-height: 260px; overflow: auto; white-space: pre-wrap; background: #f3f4f6; padding: 8px; font-size: 11px; }
+  .lab-note { color: #555; font-size: 11px; }
+</style>
+<strong>CGV-WB Seat Crawler</strong>
+<div class="tabs">
+  <button class="tab-button active" data-tab="crawler-panel">Crawler</button>
+  <button class="tab-button" data-tab="dashboard-panel">Dashboard</button>
+  <button class="tab-button" data-tab="lab-panel">Normalization Lab</button>
+</div>
+<section id="crawler-panel" class="panel active">
+  <p id="status">Đang đọc trạng thái...</p>
+  <button id="start">Quét các rạp TP.HCM</button>
+  <button id="stop">Dừng</button>
+  <label><input id="auto" type="checkbox" checked> Tự động cập nhật mỗi 4 giờ</label>
+  <div id="success-list">Chưa có rạp nào được crawl trong phiên này.</div>
+</section>
+<section id="dashboard-panel" class="panel">
+  <div id="dashboard-metrics">Đang đọc dashboard...</div>
+  <button id="pause-dashboard">Pause</button>
+  <button id="resume-dashboard">Resume</button>
+  <button id="retry-dashboard">Retry eligible</button>
+  <button id="export-logs">Export logs</button>
+  <button id="export-snapshots">Export snapshot manifest</button>
+  <pre id="dashboard-errors">Chưa có lỗi.</pre>
+</section>
+<section id="lab-panel" class="panel">
+  <p class="lab-note">Chỉ chạy fixture cục bộ trong extension. Không gửi payload tới CGV hoặc dịch vụ bên ngoài.</p>
+  <label for="lab-input">Input Editor</label>
+  <textarea id="lab-input" spellcheck="false">%252Fbooking%2Fseat</textarea>
+  <label for="lab-content-type">Content-Type / charset</label>
+  <input id="lab-content-type" type="text" value="text/plain; charset=UTF-8">
+  <button id="lab-run">Phân tích local</button>
+  <button id="lab-fixtures">Chạy fixtures</button>
+  <button id="lab-export">Export JSON</button>
+  <h4>Encoding / Unicode / Charset / Whitespace / Differential Results</h4>
+  <pre id="lab-results">Chưa chạy kiểm thử.</pre>
+  <h4>Test History</h4>
+  <pre id="lab-history">Chưa có lịch sử.</pre>
+</section>
+<script type="module" src="popup.js"></script>

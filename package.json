@@ -7,7 +7,10 @@
     "dev": "vite",
     "dev:all": "node scripts/dev-all.mjs",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:normalization": "node --test tests/normalization-lab.test.js",
+    "test:collection": "node --test tests/collection-engine.test.js",
+    "test:extension": "node --test tests/normalization-lab.test.js tests/collection-engine.test.js"
   },
   "dependencies": {
     "@react-three/drei": "^9.117.3",

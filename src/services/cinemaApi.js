@@ -24,6 +24,11 @@ export { normalizeCinemaId };
 export const USE_MOCK_API = false;
 export const USE_REAL_ROOM_LAYOUTS = true;
 export const HAS_REALTIME_SEAT_API = false;
+// Delayed snapshots are opt-in so a missing backend/database never changes the
+// existing seat-selection experience. Enable with VITE_ENABLE_SEAT_SNAPSHOT_SYNC=true.
+export const USE_SEAT_SNAPSHOT_SYNC = import.meta.env?.VITE_ENABLE_SEAT_SNAPSHOT_SYNC === 'true';
+export const SEAT_SNAPSHOT_MAX_AGE_MS =
+  Math.max(1, Number(import.meta.env?.VITE_SEAT_SNAPSHOT_MAX_AGE_MINUTES || 15)) * 60_000;
 export const API_BASE_URL = (import.meta.env?.VITE_API_BASE_URL || '/api/v1').replace(/\/$/, '');
 
 /**
@@ -1726,12 +1731,166 @@ export async function findRealRoomLayout({ cinemaId, cinemaName, roomName } = {}
   return resolveRealSeatLayout({ cinemaId, cinemaName, roomName });
 }
 
+function normalizeSnapshotSeatStatus(rawStatus, selectable) {
+  const status = String(rawStatus || '').trim().toLowerCase();
+  if (status.includes('hold') || status.includes('reserved') || status.includes('booking')) {
+    return 'holding';
+  }
+  if (
+    status.includes('sold') ||
+    status.includes('occupied') ||
+    status.includes('unavailable') ||
+    status.includes('booked')
+  ) {
+    return 'sold';
+  }
+  return selectable === false ? 'sold' : 'available';
+}
+
+function adaptPersistedSeatSnapshot(snapshot, baseLayout, showtimeId) {
+  const payload = snapshot?.data || snapshot;
+  const capturedAt = payload?.retrieved_at || payload?.captured_at || payload?.received_at;
+  const retrievedAt = capturedAt ? Date.parse(capturedAt) : NaN;
+  if (!Number.isFinite(retrievedAt) || Date.now() - retrievedAt > SEAT_SNAPSHOT_MAX_AGE_MS) {
+    return null;
+  }
+
+  const sourceSeats = Array.isArray(payload?.seats) ? payload.seats : [];
+  const byCode = new Map();
+  sourceSeats.forEach((seat) => {
+    const code = String(seat?.seat_id || seat?.area_code || seat?.source_seat_id || seat?.label || '').trim();
+    if (code) byCode.set(code, seat);
+    const label = String(seat?.label || '').trim().toUpperCase();
+    if (label) byCode.set(label, seat);
+  });
+  if (byCode.size === 0) return null;
+
+  const findSourceSeat = (seatCode) =>
+    byCode.get(String(seatCode || '').trim()) ||
+    byCode.get(String(seatCode || '').trim().toUpperCase()) ||
+    null;
+
+  const combineSnapshotSeats = (seatCodes) => {
+    const parts = seatCodes.map(findSourceSeat).filter(Boolean);
+    if (parts.length !== seatCodes.length) return null;
+
+    const statuses = parts.map((part) =>
+      normalizeSnapshotSeatStatus(part.seat_status || part.status || part.source_status, part.is_selectable)
+    );
+    const status = statuses.includes('sold')
+      ? 'sold'
+      : statuses.includes('holding')
+        ? 'holding'
+        : 'available';
+    const prices = parts
+      .map((part) => Number(part.selling_price ?? part.ktea_price ?? part.original_price ?? part.price))
+      .filter(Number.isFinite);
+    const originalPrices = parts
+      .map((part) => Number(part.original_price ?? part.source_price ?? part.price))
+      .filter(Number.isFinite);
+    const first = parts[0];
+    return {
+      ...first,
+      status,
+      seat_status: status,
+      price: prices.length ? Math.max(...prices) : undefined,
+      original_price: originalPrices.length ? Math.max(...originalPrices) : undefined,
+      source_status: statuses.join(','),
+    };
+  };
+
+  let matched = 0;
+  const seats = baseLayout.seats.map((seat) => {
+    const directCode = String(seat.id || '').trim();
+    const directLabel = String(seat.label || '').trim().toUpperCase();
+    const source =
+      findSourceSeat(directCode) ||
+      findSourceSeat(directLabel) ||
+      (directCode.includes('-')
+        ? combineSnapshotSeats(directCode.split('-').map((part) => part.trim()))
+        : directLabel.includes('-')
+          ? combineSnapshotSeats(directLabel.split('-').map((part) => part.trim()))
+          : null);
+    if (!source) {
+      return {
+        ...seat,
+        // A valid snapshot that omits a layout seat is safer as blocked than
+        // silently presenting that seat as available.
+        status: 'sold',
+        sourceSeatStatus: 'MISSING_FROM_SNAPSHOT',
+      };
+    }
+    matched += 1;
+    const originalPrice = Number(
+      source.original_price ?? source.source_price ?? source.price ?? seat.originalPrice
+    );
+    const sellingPrice = Number(
+      source.selling_price ?? source.ktea_price ?? source.original_price ?? source.price ?? seat.kteaPrice
+    );
+    return {
+      ...seat,
+      status: normalizeSnapshotSeatStatus(
+        source.seat_status || source.status || source.source_status,
+        source.is_selectable
+      ),
+      originalPrice: Number.isFinite(originalPrice) ? originalPrice : seat.originalPrice,
+      kteaPrice: Number.isFinite(sellingPrice) ? sellingPrice : seat.kteaPrice,
+      sourceSeatStatus: source.seat_status || source.status || source.source_status || null,
+      sourceSeatPrice: source.source_price ?? source.price ?? source.original_price ?? null,
+    };
+  });
+
+  if (matched < Math.max(1, Math.ceil(baseLayout.seats.length * 0.8))) return null;
+  return {
+    ...baseLayout,
+    showtimeId,
+    seats,
+    fetchedAt: capturedAt,
+    seatDataSource: 'delayed_snapshot',
+  };
+}
+
+async function fetchLatestSeatSnapshot(showtimeId, roomContext = {}, baseLayout) {
+  if (!USE_SEAT_SNAPSHOT_SYNC || !showtimeId || !roomContext?.cinemaId || !roomContext?.showDate) {
+    return null;
+  }
+  const query = new URLSearchParams({
+    cinema_id: String(roomContext.cinemaId),
+    session_id: String(showtimeId),
+    show_date: String(roomContext.showDate),
+  });
+  try {
+    const captureResponse = await fetch(`${API_BASE_URL}/seatmap-captures/latest?${query.toString()}`, {
+      headers: { Accept: 'application/json' },
+    });
+    if (captureResponse.ok) {
+      const capture = await captureResponse.json();
+      const adaptedCapture = adaptPersistedSeatSnapshot(capture, baseLayout, showtimeId);
+      if (adaptedCapture) return adaptedCapture;
+    }
+    const response = await fetch(`${API_BASE_URL}/seatmap-snapshots/latest?${query.toString()}`, {
+      headers: { Accept: 'application/json' },
+    });
+    if (!response.ok) return null;
+    const snapshot = await response.json();
+    return adaptPersistedSeatSnapshot(snapshot, baseLayout, showtimeId);
+  } catch {
+    return null;
+  }
+}
+
 export async function fetchSeatMap(showtimeId, roomContext = {}) {
   const realLayout = await findRealRoomLayout(roomContext);
   const baseLayout = realLayout || getMockSeatLayout('standard');
   const isEvening = /_(1[7-9]|2[0-3])\d{2}$/.test(showtimeId || '');
   const baseOrig = isEvening ? 115000 : 95000;
   const baseKtea = isEvening ? 85000 : 69000;
+
+  const persistedSnapshot = await fetchLatestSeatSnapshot(showtimeId, roomContext, baseLayout);
+  if (persistedSnapshot) {
+    latestSeatMapStore.set(showtimeId, persistedSnapshot);
+    return persistedSnapshot;
+  }
 
   // Khi CHƯA có API ghế realtime: 100% ghế đều trống ('available') để khách thử POV mọi chỗ
   if (!HAS_REALTIME_SEAT_API) {
